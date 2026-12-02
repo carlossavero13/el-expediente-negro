@@ -1,31 +1,987 @@
-<!doctype html>
-<html lang="es">
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>El Expediente Negro — El caso sigue abierto</title>
-<meta name="description" content="Un experimento. Una universidad. Una verdad enterrada. Entra al universo de El Expediente Negro y reconstruye el misterio del ID-99X.">
-<meta name="theme-color" content="#0b0d0c"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0d0c'/%3E%3Ctext x='12' y='46' fill='%23df453e' font-size='40' font-family='monospace'%3EE%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="El misterio del experimento ID-99X. Cortometraje, seis archivos clasificados, laboratorio de pistas y bitácora del universo transmedia El Expediente Negro.">
+<meta name="theme-color" content="#070707">
+    <title>EL EXPEDIENTE NEGRO | El misterio del experimento ID-99X</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Tipografías de impacto, máquina de escribir y estética analógica -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Oswald:wght@500;700&family=Special+Elite&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para iconografía forense y de plataformas -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script src="theme.js"></script>
+
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<a class="skip" href="#caso">Saltar al contenido</a>
-<header><a class="brand" href="#inicio" aria-label="El Expediente Negro, inicio"><span class="brand-mark">E<span>N</span></span><span>EL EXPEDIENTE<br>NEGRO</span></a><nav aria-label="Navegación principal"><a href="#caso">El caso</a><a href="#evidencias">Evidencias</a><a href="#universo">El universo</a></nav><a class="header-link" href="#evidencias">ACCESO AL ARCHIVO <span>+</span></a></header>
-<main>
-<section class="hero" id="inicio" aria-labelledby="hero-title">
-<div class="hero-image"></div><div class="scanlines" aria-hidden="true"></div>
-<div class="camera mono" aria-hidden="true"><span>CAM_04 / ARCHIVO RECUPERADO</span><span class="rec">REC</span></div>
-<div class="hero-content"><p class="eyebrow"><span></span> THRILLER CONSPIRATIVO · EXPERIENCIA TRANSMEDIA</p><h1 id="hero-title"><span>EL EXPEDIENTE</span><strong>NEGRO</strong></h1><p class="hero-tagline">La verdad no desaparece.<br><em>Alguien la esconde.</em></p><p class="hero-description">Una universidad. Un experimento. Un caso que nunca debió salir a la luz. Ahora, las piezas están en tus manos.</p><a class="button primary" href="#caso"><span class="folder" aria-hidden="true"></span> ABRIR EL EXPEDIENTE</a><p class="hero-note mono">CASO ID-99X / INVESTIGACIÓN ABIERTA</p></div>
-<div class="hero-bottom mono"><span>NO TODO LO QUE VES ES TODA LA VERDAD.</span><a href="#caso">DESCIENDE AL CASO <span aria-hidden="true">⌄</span></a><span>SEÑAL PARCIALMENTE RECUPERADA</span></div>
-</section>
-<div class="warning-strip mono"><span>DOCUMENTACIÓN CLASIFICADA</span><span aria-hidden="true">×</span><span>EXPERIMENTO ID-99X</span><span aria-hidden="true">×</span><span>EL CASO SIGUE ABIERTO</span><span aria-hidden="true">×</span><span>NO PIERDAS LA SEÑAL</span></div>
-<section class="case section" id="caso"><div><p class="eyebrow red">EL ORIGEN DEL EXPEDIENTE</p><h2>Algo ocurrió.<br><span>Alguien lo sabía.</span></h2><p>Elena era una estudiante universitaria. Una extraña alteración y un violento incidente con sus compañeros cambiaron todo.</p><p>Detrás de lo que parecía un hecho aislado se oculta un experimento de control social. Un nombre conecta las pistas: <b>ID-99X.</b></p><p class="question">¿Qué le ocurrió realmente a Elena?</p><a class="text-link" href="#evidencias">EXAMINAR LAS EVIDENCIAS <span>+</span></a></div><aside class="dossier" aria-label="Ficha del expediente"><div class="paper-top mono"><span>ARCHIVO RESERVADO</span><span>ID-99X</span></div><h3>INFORME<br>DEL INCIDENTE</h3><span class="stamp">CLASIFICADO</span><dl><div><dt>SUJETO</dt><dd>Elena</dd></div><div><dt>UBICACIÓN</dt><dd>Universidad / <span class="redacted" aria-label="Información censurada">RESERVADO</span></dd></div><div><dt>VÍNCULO</dt><dd>Experimento ID-99X</dd></div><div><dt>ESTADO</dt><dd class="case-open">Sin resolver</dd></div></dl><div class="redacted-lines" aria-hidden="true"><i></i><i></i><i></i></div><p class="paper-note">El incidente es solo el comienzo.</p><div class="paper-bottom mono">COPIA DE INVESTIGACIÓN <span>ACCESO PARCIAL</span></div></aside></section>
-<section class="evidence-section section" id="evidencias"><div class="section-heading"><div><p class="eyebrow red">FRAGMENTOS DE UNA MISMA HISTORIA</p><h2>Sigue las pistas.</h2></div><p>Ningún archivo cuenta toda la historia.<br>Abre cada ficha y conecta los hechos.</p></div><div class="evidence-grid">
-<button class="evidence" data-file="incident"><div class="evidence-art footage"><span class="mono art-label">REGISTRO VISUAL</span><span class="crosshair" aria-hidden="true">+</span><span class="mono art-footer">UNIVERSIDAD / SEÑAL INESTABLE</span></div><div class="evidence-copy"><span class="mono category">EL DETONANTE</span><h3>El incidente de Elena</h3><p>Una alteración inexplicable. El punto de partida de todas las preguntas.</p><span class="file-link mono">ABRIR FICHA <b>+</b></span></div></button>
-<button class="evidence" data-file="phone"><div class="evidence-art phone-art"><span class="mono art-label">DISPOSITIVO RECUPERADO</span><div class="phone" aria-hidden="true"><span>ARCHIVO DE AUDIO</span><div class="wave">▂▅▃▇▅▂▆▃▇▂▅</div><small>REGISTRO CLANDESTINO</small></div></div><div class="evidence-copy"><span class="mono category">EL HALLAZGO</span><h3>El teléfono encontrado</h3><p>Una grabación conecta a un científico con el experimento.</p><span class="file-link mono">ABRIR FICHA <b>+</b></span></div></button>
-<button class="evidence" data-file="substance"><div class="evidence-art substance-art"><span class="mono art-label">DOCUMENTACIÓN RESERVADA</span><div class="id-art" aria-hidden="true">ID-99X<small>CONTROL / EXPERIMENTAL</small></div><div class="barcode" aria-hidden="true"></div></div><div class="evidence-copy"><span class="mono category">LA CONEXIÓN</span><h3>El experimento ID-99X</h3><p>El origen, los efectos y las personas detrás de una misma incógnita.</p><span class="file-link mono">ABRIR FICHA <b>+</b></span></div></button>
-</div><p class="archive-note mono">FICHAS NARRATIVAS · LAS PIEZAS AUDIOVISUALES SE PUBLICARÁN CON EL PROYECTO.</p></section>
-<section class="universe section" id="universo"><div class="section-heading"><div><p class="eyebrow red">UNA HISTORIA. DISTINTAS ENTRADAS.</p><h2>El expediente<br>no termina aquí.</h2></div><p>Cada plataforma revela una parte.<br>La verdad aparece cuando las conectas.</p></div><div class="platforms"><article><span class="platform-label mono">YOUTUBE / CORTOMETRAJE</span><h3>Observa el incidente.</h3><p>Conoce a Elena y el acontecimiento que pone en marcha la investigación.</p><span class="status mono">ESTRENO POR ANUNCIAR</span></article><article><span class="platform-label mono">TIKTOK / EVIDENCIAS</span><h3>Investiga las señales.</h3><p>Sigue los hallazgos de un investigador anónimo. Examina archivos, grabaciones y pistas.</p><span class="status mono">CANAL POR ANUNCIAR</span></article><article><span class="platform-label mono">PODCAST / TESTIMONIOS</span><h3>Escucha lo que falta.</h3><p>Reconstruye el Caso Cero y profundiza en los antecedentes del ID-99X.</p><span class="status mono">EPISODIOS PRÓXIMAMENTE</span></article></div></section>
-<section class="closing"><p class="eyebrow">EL SILENCIO TAMBIÉN ES UNA PISTA</p><h2>Ya sabes demasiado<br>para mirar a otro lado.</h2><a class="button primary" href="#evidencias">VOLVER AL ARCHIVO</a><p class="mono">LA INVESTIGACIÓN CONTINÚA.</p></section>
-</main><footer><a class="brand" href="#inicio"><span class="brand-mark">E<span>N</span></span><span>EL EXPEDIENTE<br>NEGRO</span></a><p>Una experiencia de ficción transmedia.<br>Thriller conspirativo · Terror psicológico</p><a href="#inicio" class="mono">VOLVER AL INICIO</a></footer>
-<dialog aria-labelledby="file-title"><div class="modal-top mono"><span>EL EXPEDIENTE NEGRO / ARCHIVO</span><button class="close" aria-label="Cerrar ficha">×</button></div><p class="eyebrow red" id="file-label"></p><h2 id="file-title"></h2><p id="file-body"></p><blockquote id="file-question"></blockquote><p class="mono modal-note">SINOPSIS DEL UNIVERSO NARRATIVO · OBRA DE FICCIÓN</p><button class="button primary close-bottom">CONTINUAR INVESTIGANDO</button></dialog>
-</body></html>
+<body class="antialiased selection:bg-alertRed selection:text-white">
+
+    <!-- Capas globales VHS -->
+    <div class="vhs-scanlines"></div>
+    <div class="vhs-noise"></div>
+
+    <!-- Toast / Notificación de sistema (Sin usar alert()) -->
+    <div role="status" aria-live="polite" id="systemToast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-charcoal border-l-4 border-bloodRed text-white p-4 rounded shadow-2xl transition-all duration-300">
+        <div class="flex items-start gap-3">
+            <i class="fa-solid fa-triangle-exclamation text-bloodRed mt-1"></i>
+            <div>
+                <p id="toastTitle" class="font-heading text-sm uppercase tracking-wider text-bloodRed font-bold">ARCHIVO ACTUALIZADO</p>
+                <p id="toastMessage" class="text-xs text-gray-300 mt-1">Nueva pista registrada en tu terminal.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         BARRA DE NAVEGACIÓN FIJA Y RESPONSIVA
+         ========================================================= -->
+    <header class="fixed top-0 left-0 right-0 z-40 bg-abyss/95 backdrop-blur-md border-b border-zinc-800">
+        <!-- Franja superior de estado CCTV -->
+        <div class="bg-zinc-950 border-b border-zinc-900 px-4 py-1 text-[11px] text-zinc-400 flex flex-wrap justify-between items-center max-w-7xl mx-auto">
+            <div class="flex items-center gap-3">
+                <span class="flex items-center gap-1.5 text-bloodRed font-bold">
+                    <span class="w-2 h-2 rounded-full bg-bloodRed rec-dot"></span> REC
+                </span>
+                <span>CAM-04 // PABELLÓN UNIVERSITARIO</span>
+                <span class="hidden sm:inline text-zinc-600">|</span>
+                <span class="hidden sm:inline text-paper">CÓDIGO: <strong class="text-white">EXPEDIENTE ID-99X</strong></span>
+            </div>
+            <div class="flex items-center gap-3">
+                <span id="liveClock" class="font-typewriter text-zinc-300">2024-10-28 03:17:26</span>
+                <span class="px-1.5 py-0.5 bg-alertRed/20 border border-alertRed/50 text-bloodRed text-[10px] rounded font-bold">EXPEDIENTE ABIERTO</span>
+            </div>
+        </div>
+
+        <!-- Menú principal -->
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#inicio" class="flex items-center gap-3 group">
+                <div class="w-9 h-9 bg-alertRed flex items-center justify-center rounded text-white font-display text-xl tracking-wider group-hover:bg-bloodRed transition">
+                    99X
+                </div>
+                <div>
+                    <span class="font-display text-xl sm:text-2xl tracking-wider text-white block leading-none">EL EXPEDIENTE NEGRO</span>
+                    <span class="text-[10px] text-zinc-400 tracking-widest uppercase block">Ecosistema Transmedia</span>
+                </div>
+            </a>
+
+            <!-- Enlaces Desktop -->
+            <div class="hidden md:flex items-center gap-1 lg:gap-2">
+                <a href="#inicio" class="px-3 py-2 text-xs uppercase tracking-widest text-zinc-300 hover:text-white hover:bg-zinc-900 rounded transition">01. El Caso</a>
+                <a href="#pieza-central" class="px-3 py-2 text-xs uppercase tracking-widest text-zinc-300 hover:text-white hover:bg-zinc-900 rounded transition">02. Cortometraje</a>
+                <a href="#microcontenidos" class="px-3 py-2 text-xs uppercase tracking-widest text-zinc-300 hover:text-white hover:bg-zinc-900 rounded transition">03. Archivos E3</a>
+                <a href="#investigacion" class="px-3 py-2 text-xs uppercase tracking-widest text-zinc-300 hover:text-white hover:bg-zinc-900 rounded transition">04. Laboratorio</a>
+                <a href="#redes-creditos" class="px-3 py-2 text-xs uppercase tracking-widest text-zinc-300 hover:text-white hover:bg-zinc-900 rounded transition">05. Redes & Equipo</a>
+            </div>
+
+            <!-- Botón CTA y Menú Móvil -->
+            <div class="flex items-center gap-2">
+                <a href="#pieza-central" class="hidden sm:inline-flex items-center gap-2 bg-alertRed hover:bg-bloodRed text-white font-heading uppercase text-xs tracking-wider px-4 py-2.5 rounded transition shadow-lg shadow-alertRed/20">
+                    <i class="fa-solid fa-play"></i> Ver Evidencia
+                </a>
+                <button id="mobileMenuBtn" aria-label="Abrir menú" aria-controls="mobileMenu" aria-expanded="false" aria-label="Abrir menú" class="md:hidden p-2.5 rounded bg-zinc-900 border border-zinc-700 text-zinc-200 hover:text-white">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Menú Desplegable Móvil -->
+        <div id="mobileMenu" class="hidden md:hidden bg-charcoal border-b border-zinc-800 px-4 pt-2 pb-4 space-y-1">
+            <a href="#inicio" class="mobile-link block px-3 py-2.5 rounded text-sm text-zinc-200 hover:bg-zinc-800">01. Inicio / El Caso</a>
+            <a href="#pieza-central" class="mobile-link block px-3 py-2.5 rounded text-sm text-zinc-200 hover:bg-zinc-800">02. Pieza Central (YouTube)</a>
+            <a href="#microcontenidos" class="mobile-link block px-3 py-2.5 rounded text-sm text-zinc-200 hover:bg-zinc-800">03. Microcontenidos E3 (TikTok & Podcast)</a>
+            <a href="#investigacion" class="mobile-link block px-3 py-2.5 rounded text-sm text-zinc-200 hover:bg-zinc-800">04. Archivo Interactivo & Teorías</a>
+            <a href="#redes-creditos" class="mobile-link block px-3 py-2.5 rounded text-sm text-zinc-200 hover:bg-zinc-800">05. Redes Sociales y Créditos</a>
+        </div>
+    </header>
+
+    <!-- =========================================================
+         SECCIÓN 1: INICIO / EL CASO (HERO + CONCEPTO TRANSMEDIA)
+         ========================================================= -->
+    <main class="pt-24">
+        <section id="inicio" class="relative py-12 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <!-- Marco estilo visor de cámara de vigilancia -->
+            <div class="relative border border-zinc-800 bg-charcoal/80 rounded-lg p-6 sm:p-10 lg:p-12 shadow-2xl overflow-hidden">
+                <!-- Esquinas de visor CCTV -->
+                <div class="absolute top-3 left-3 w-6 h-6 border-t-2 border-l-2 border-zinc-500"></div>
+                <div class="absolute top-3 right-3 w-6 h-6 border-t-2 border-r-2 border-zinc-500"></div>
+                <div class="absolute bottom-3 left-3 w-6 h-6 border-b-2 border-l-2 border-zinc-500"></div>
+                <div class="absolute bottom-3 right-3 w-6 h-6 border-b-2 border-r-2 border-zinc-500"></div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                    <!-- Columna Izquierda: Titular y Sinopsis Transmedial -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="flex flex-wrap items-center gap-3">
+                            <span class="px-2.5 py-1 bg-zinc-900 border border-zinc-700 text-xs text-zinc-300 rounded font-bold tracking-widest">
+                                ARCHIVO CLASIFICADO // N.º ID-99X
+                            </span>
+                            <span class="text-xs text-bloodRed font-bold tracking-wider uppercase">
+                                <i class="fa-solid fa-circle-radiation mr-1"></i> Nivel de Alerta: Máximo
+                            </span>
+                        </div>
+
+                        <div>
+                            <h1 class="font-display text-5xl sm:text-6xl lg:text-7xl text-white uppercase tracking-wide leading-none glitch-text">
+                                EL EXPEDIENTE NEGRO
+                            </h1>
+                            <p class="font-heading text-xl sm:text-2xl text-bloodRed uppercase tracking-widest mt-2">
+                                El misterio del experimento ID-99X
+                            </p>
+                        </div>
+
+                        <!-- Sinopsis Transmedial fiel al documento -->
+                        <div class="bg-abyss/90 border-l-4 border-alertRed p-5 rounded-r space-y-3">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs uppercase tracking-widest text-zinc-400 font-bold">Sinopsis Transmedial & Concepto de Campaña</span>
+                                <span class="text-[11px] text-zinc-500">REF: UNIV-LIMA-09</span>
+                            </div>
+                            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+                                <strong class="text-white">El Expediente Negro</strong> es una experiencia transmedia de <span class="text-bloodRed font-bold">thriller conspirativo y terror psicológico</span> cuyo eje central es un cortometraje que revela un experimento clandestino de control social dentro de una universidad.
+                            </p>
+                            <p class="text-sm text-zinc-300 leading-relaxed">
+                                A partir del misterio del compuesto <strong class="text-paper bg-zinc-800 px-1.5 py-0.5 rounded">ID-99X</strong> y el incidente protagonizado por <strong>Elena</strong>, la historia se expande mediante <span class="underline decoration-alertRed">YouTube, TikTok y Spotify</span>. Cada plataforma aporta fragmentos, grabaciones recuperadas y testimonios para que tú reconstruyas los hechos y descubras la verdad.
+                            </p>
+                        </div>
+
+                        <!-- Botones de acción -->
+                        <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                            <a href="#pieza-central" class="inline-flex items-center justify-center gap-3 bg-alertRed hover:bg-bloodRed text-white font-heading text-base uppercase tracking-wider px-6 py-4 rounded transition shadow-lg shadow-alertRed/30">
+                                <i class="fa-solid fa-film"></i>
+                                Mira el cortometraje y comienza a investigar
+                            </a>
+                            <a href="#microcontenidos" class="inline-flex items-center justify-center gap-2 bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-paper font-heading text-base uppercase tracking-wider px-6 py-4 rounded transition">
+                                <i class="fa-solid fa-folder-open"></i>
+                                Explorar Archivos E3
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Columna Derecha: Tarjeta Scrapbook Grunge de Evidencia Inicial -->
+                    <div class="lg:col-span-5">
+                        <div class="paper-sheet torn-bottom p-6 sm:p-7 rounded-sm transform rotate-1 hover:rotate-0 transition duration-300">
+                            <!-- Cinta adhesiva superior -->
+                            <div class="tape-strip w-28 h-7 absolute -top-3.5 left-1/2 -translate-x-1/2 -rotate-2"></div>
+
+                            <div class="flex justify-between items-start border-b-2 border-zinc-800 pb-3 mb-4">
+                                <div>
+                                    <p class="text-[11px] font-bold uppercase tracking-widest text-zinc-700">DEPARTAMENTO DE INVESTIGACIÓN</p>
+                                    <h2 class="font-heading text-2xl font-bold text-black uppercase">CARPETA DE CASO #ID-99X</h2>
+                                </div>
+                                <span class="stamp-badge text-xs">CONFIDENCIAL</span>
+                            </div>
+
+                            <!-- Fotografía simulada de vigilancia / collage -->
+                            <div class="relative bg-zinc-900 h-48 rounded-sm overflow-hidden mb-4 border-2 border-zinc-800 group">
+                                <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=800&q=80" 
+                                     onerror="this.src='https://placehold.co/800x450/121212/ef4444?text=CAM-04+PASILLO+UNIVERSITARIO'"
+                                     alt="Pasillo universitario vigilancia nocturna" 
+                                     class="w-full h-full object-cover grayscale contrast-150 brightness-75 group-hover:scale-105 transition duration-500">
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-red-950/30 to-transparent"></div>
+                                <div class="absolute top-2 left-2 bg-black/80 text-white text-[10px] px-2 py-0.5 font-typewriter flex items-center gap-1.5">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-red-600 rec-dot"></span> REC 03:17:26
+                                </div>
+                                <div class="absolute bottom-2 left-3 right-3 text-white">
+                                    <p class="text-[11px] text-red-400 font-bold uppercase">EVIDENCIA VISUAL 00-A</p>
+                                    <p class="text-xs text-zinc-200">Registro previo al incidente de Elena en el pabellón central.</p>
+                                </div>
+                            </div>
+
+                            <ul class="space-y-2 text-xs text-zinc-900 border-t border-zinc-400 pt-3">
+                                <li class="flex justify-between">
+                                    <span class="font-bold">SUJETO PRINCIPAL:</span>
+                                    <span>Elena (Estudiante Universitaria)</span>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span class="font-bold">AGENTE DETECTADO:</span>
+                                    <span class="bg-black text-white px-1.5">Sustancia Experimental ID-99X</span>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span class="font-bold">INFORMANTE CLAVE:</span>
+                                    <span>Alberto Vega (Grabación recuperada)</span>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span class="font-bold">ESTADO DEL CASO:</span>
+                                    <span class="text-alertRed font-bold">ABIERTO AL PÚBLICO</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recorrido del Investigador (User Journey del documento) -->
+                <div class="mt-12 pt-8 border-t border-zinc-800">
+                    <p class="text-center text-xs uppercase tracking-[0.25em] text-zinc-400 mb-5">
+                        Recorrido del Investigador Digital // Estrategia de Engagement
+                    </p>
+                    <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 text-center">
+                        <div class="bg-zinc-900/90 border border-zinc-800 p-3 rounded hover:border-alertRed transition">
+                            <span class="text-bloodRed font-display text-lg block">01. VER</span>
+                            <span class="text-[11px] text-zinc-400">Cortometraje en YouTube</span>
+                        </div>
+                        <div class="bg-zinc-900/90 border border-zinc-800 p-3 rounded hover:border-alertRed transition">
+                            <span class="text-bloodRed font-display text-lg block">02. SOSPECHAR</span>
+                            <span class="text-[11px] text-zinc-400">Anomalías del ID-99X</span>
+                        </div>
+                        <div class="bg-zinc-900/90 border border-zinc-800 p-3 rounded hover:border-alertRed transition">
+                            <span class="text-bloodRed font-display text-lg block">03. INVESTIGAR</span>
+                            <span class="text-[11px] text-zinc-400">Archivos en TikTok y Audio</span>
+                        </div>
+                        <div class="bg-zinc-900/90 border border-zinc-800 p-3 rounded hover:border-alertRed transition">
+                            <span class="text-bloodRed font-display text-lg block">04. INTERACTUAR</span>
+                            <span class="text-[11px] text-zinc-400">Cruzar pistas y debatir</span>
+                        </div>
+                        <div class="col-span-2 sm:col-span-1 bg-zinc-900/90 border border-zinc-800 p-3 rounded hover:border-alertRed transition">
+                            <span class="text-bloodRed font-display text-lg block">05. DESCUBRIR</span>
+                            <span class="text-[11px] text-zinc-400">La verdad tras el experimento</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SECCIÓN 2: PIEZA CENTRAL (YOUTUBE - DETONANTE NARRATIVO)
+             ========================================================= -->
+        <section id="pieza-central" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-zinc-900">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                <div>
+                    <div class="flex items-center gap-2 text-bloodRed text-xs font-bold uppercase tracking-widest mb-1">
+                        <i class="fa-brands fa-youtube text-base"></i> Plataforma Detonante // Fase de Lanzamiento
+                    </div>
+                    <h2 class="font-display text-3xl sm:text-5xl text-white uppercase tracking-wide">
+                        PIEZA AUDIOVISUAL CENTRAL
+                    </h2>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <button id="btnModeCorto" onclick="switchVideoMode('corto')" class="px-4 py-2 rounded text-xs font-bold uppercase tracking-wider bg-alertRed text-white border border-bloodRed transition">
+                        <i class="fa-solid fa-film mr-1.5"></i> Cortometraje Principal
+                    </button>
+                    <button id="btnModeTeaser" onclick="switchVideoMode('teaser')" class="px-4 py-2 rounded text-xs font-bold uppercase tracking-wider bg-zinc-900 text-zinc-300 border border-zinc-700 hover:text-white transition">
+                        <i class="fa-solid fa-bolt mr-1.5"></i> Tráiler Teaser (D-3)
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Reproductor Estética Miniatura Oficial + Visor Interactivo -->
+                <div class="lg:col-span-8 bg-charcoal border border-zinc-800 rounded-lg overflow-hidden shadow-2xl">
+                    <!-- Barra superior estilo reproductor -->
+                    <div class="bg-zinc-950 px-4 py-2.5 border-b border-zinc-800 flex items-center justify-between text-xs">
+                        <span id="videoHeaderLabel" class="text-zinc-300 font-bold truncate">
+                            <i class="fa-brands fa-youtube text-bloodRed mr-2"></i>El Expediente Negro: El misterio del experimento ID-99X | Cortometraje de terror
+                        </span>
+                        <span class="text-zinc-500 hidden sm:inline">16:9 // HD VHS-RIP</span>
+                    </div>
+
+                    <!-- Contenedor de Pantalla 16:9 -->
+                    <div id="videoStage" class="relative aspect-video bg-abyss overflow-hidden group">
+                        <!-- Miniatura Propuesta (Página 24 del PDF) -->
+                        <div id="videoThumbnailOverlay" class="absolute inset-0 z-10 flex flex-col justify-between p-5 sm:p-8 bg-cover bg-center transition-opacity duration-500"
+                             style="background-image: linear-gradient(to right, rgba(7,7,7,0.92) 30%, rgba(185,28,28,0.35) 100%), url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1280&q=80');">
+                            
+                            <!-- Fila Superior Miniatura: REC y Fecha exacta del PDF -->
+                            <div class="flex justify-between items-start">
+                                <div class="bg-black/80 border border-zinc-700 px-3 py-1 rounded text-xs sm:text-sm font-typewriter text-white flex items-center gap-2">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-bloodRed rec-dot"></span>
+                                    <span>REC</span>
+                                    <span class="text-zinc-400">2024-10-28</span>
+                                    <span class="text-bloodRed font-bold">03:17:26</span>
+                                </div>
+                                <span class="stamp-badge text-xs sm:text-sm bg-paper/95">CONFIDENCIAL</span>
+                            </div>
+
+                            <!-- Centro Miniatura: Botón Play y Título Impacto -->
+                            <div class="my-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+                                <div class="max-w-md space-y-2">
+                                    <span class="inline-block bg-alertRed text-white text-[11px] font-bold px-2 py-0.5 uppercase tracking-widest">
+                                        ARCHIVO DESCLASIFICADO
+                                    </span>
+                                    <h3 id="stageTitle" class="font-display text-3xl sm:text-5xl text-white uppercase tracking-wider leading-none drop-shadow">
+                                        EXPEDIENTE ID-99X
+                                    </h3>
+                                    <p id="stageSubtitle" class="text-xs sm:text-sm text-zinc-200">
+                                        El caso de Elena: alteración psicológica y ataque en el campus universitario.
+                                    </p>
+                                </div>
+
+                                <button onclick="toggleSimulatedPlayback()" class="mx-auto sm:mx-0 w-20 h-20 rounded-full bg-alertRed/95 hover:bg-bloodRed text-white flex items-center justify-center shadow-2xl shadow-red-900/80 border-2 border-white/80 transform hover:scale-110 transition cursor-pointer" aria-label="Reproducir secuencia">
+                                    <i class="fa-solid fa-play text-3xl ml-1"></i>
+                                </button>
+                            </div>
+
+                            <!-- Fila Inferior Miniatura -->
+                            <div class="flex flex-wrap justify-between items-center text-[11px] text-zinc-300 border-t border-white/15 pt-3">
+                                <span>CATEGORÍA: CINE Y ANIMACIÓN // TERROR PSICOLÓGICO</span>
+                                <span class="text-paper font-bold">“El expediente sigue abierto.”</span>
+                            </div>
+                        </div>
+
+                        <!-- Pantalla de Reproducción Simulada Activa (Secuencia Found Footage interactiva) -->
+                        <div id="videoActivePlayer" class="hidden absolute inset-0 z-20 bg-black flex flex-col justify-between p-6">
+                            <div class="flex justify-between items-center text-xs text-phosphor font-typewriter">
+                                <span><i class="fa-solid fa-circle text-bloodRed rec-dot mr-1.5"></i>REPRODUCIENDO CINTA RECUPERADA // ID-99X</span>
+                                <button onclick="stopSimulatedPlayback()" class="px-2.5 py-1 bg-zinc-800 hover:bg-zinc-700 text-white rounded text-xs">
+                                    <i class="fa-solid fa-xmark mr-1"></i> Cerrar Visor
+                                </button>
+                            </div>
+
+                            <div id="sequenceDisplay" class="my-auto max-w-2xl mx-auto text-center space-y-4 px-4">
+                                <p id="seqTimestamp" class="text-bloodRed font-typewriter text-sm tracking-widest">[00:00:14] REGISTRO DE CÁMARA INTERNA</p>
+                                <p id="seqNarration" class="font-typewriter text-base sm:text-xl text-paper leading-relaxed">
+                                    "Elena ingresa al laboratorio del ala norte a las 02:40 AM. Presenta dilatación pupilar severa y murmura repetidamente el código ID-99X..."
+                                </p>
+                                <div class="flex justify-center gap-2 pt-2">
+                                    <button onclick="prevScene()" class="px-3 py-1.5 bg-zinc-900 border border-zinc-700 text-xs text-zinc-300 hover:text-white rounded">
+                                        <i class="fa-solid fa-backward-step mr-1"></i> Escena Anterior
+                                    </button>
+                                    <button onclick="nextScene()" class="px-3 py-1.5 bg-alertRed text-xs text-white font-bold hover:bg-bloodRed rounded">
+                                        Siguiente Escena <i class="fa-solid fa-forward-step ml-1"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Barra de progreso VHS -->
+                            <div class="space-y-2">
+                                <div class="w-full bg-zinc-800 h-1.5 rounded-full overflow-hidden">
+                                    <div id="videoProgressBar" class="bg-bloodRed h-full w-1/4 transition-all duration-300"></div>
+                                </div>
+                                <div class="flex justify-between items-center text-[11px] text-zinc-400">
+                                    <span id="sceneCounter">Escena 1 de 4 — Detonante Narrativo</span>
+                                    <a href="https://drive.google.com/drive/folders/1tnipL173EimV6liwsah4yOHMcx6VHOUn?usp=drive_link" target="_blank" rel="noopener noreferrer" class="text-bloodRed hover:underline font-bold">
+                                        Abrir archivo de video completo en Drive <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="implementation-note px-5">Visor narrativo interactivo: presenta secuencias de texto. El material audiovisual se consulta desde los enlaces a Drive. Las cifras de audiencia pertenecen a la maqueta de campaña.</p>
+<!-- Metadatos estilo YouTube del PDF (Página 22 y 23) -->
+                    <div class="p-5 sm:p-6 bg-charcoal space-y-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-zinc-800">
+                            <div class="flex items-center gap-3">
+                                <div class="w-11 h-11 rounded-full bg-abyss border border-alertRed flex items-center justify-center font-display text-bloodRed text-lg">
+                                    EN
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-white text-sm flex items-center gap-1.5">
+                                        El Expediente Negro <i class="fa-solid fa-circle-check text-zinc-400 text-xs"></i>
+                                    </h4>
+                                    <p class="text-xs text-zinc-400">12.4 K investigadores suscritos • Detonante narrativo</p>
+                                </div>
+                            </div>
+
+                            <div class="flex flex-wrap gap-2">
+                                <a href="https://drive.google.com/drive/folders/1tnipL173EimV6liwsah4yOHMcx6VHOUn?usp=drive_link" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-paper hover:bg-white text-black font-bold text-xs px-4 py-2.5 rounded transition">
+                                    <i class="fa-brands fa-google-drive text-alertRed"></i> Ver Material Audiovisual (Drive)
+                                </a>
+                                <button id="followCase" onclick="toggleFollowCase()" aria-pressed="false" class="inline-flex items-center gap-2 bg-zinc-800 hover:bg-zinc-700 text-white text-xs font-bold px-4 py-2.5 rounded border border-zinc-700 transition">
+                                    <i class="fa-solid fa-bell text-bloodRed"></i> Seguir Caso
+                                </button>
+                            </div>
+                        </div>
+
+                        <p class="text-sm text-zinc-300 leading-relaxed">
+                            <strong class="text-white">Descripción oficial:</strong> Presenta el caso de <span class="text-paper font-bold">Elena</span>, una estudiante universitaria que después de experimentar una extraña alteración protagoniza un violento ataque contra sus compañeros. Este acontecimiento funciona como el detonante de la historia y deja abiertas preguntas sobre el experimento <span class="text-bloodRed font-bold">ID-99X</span>.
+                        </p>
+
+                        <!-- Etiquetas SEO del documento (Página 23) -->
+                        <div class="flex flex-wrap gap-1.5 pt-1">
+                            <span class="text-[11px] bg-zinc-900 text-zinc-400 border border-zinc-800 px-2.5 py-1 rounded">#ElExpedienteNegro</span>
+                            <span class="text-[11px] bg-zinc-900 text-zinc-400 border border-zinc-800 px-2.5 py-1 rounded">#ExperimentoID99X</span>
+                            <span class="text-[11px] bg-zinc-900 text-zinc-400 border border-zinc-800 px-2.5 py-1 rounded">#TerrorPsicológico</span>
+                            <span class="text-[11px] bg-zinc-900 text-zinc-400 border border-zinc-800 px-2.5 py-1 rounded">#TerrorAnalógico</span>
+                            <span class="text-[11px] bg-zinc-900 text-zinc-400 border border-zinc-800 px-2.5 py-1 rounded">#FoundFootage</span>
+                            <span class="text-[11px] bg-zinc-900 text-zinc-400 border border-zinc-800 px-2.5 py-1 rounded">#CortometrajePeruano</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ficha Técnica del Caso (Columna Derecha) -->
+                <div class="lg:col-span-4 space-y-6">
+                    <div class="paper-sheet p-6 rounded-sm">
+                        <div class="tape-strip w-24 h-6 absolute -top-3 right-6 rotate-3"></div>
+                        <h3 class="font-heading text-xl font-bold uppercase text-black border-b-2 border-black pb-2 mb-4">
+                            FICHA TÉCNICA DEL EXPEDIENTE
+                        </h3>
+                        <dl class="space-y-3 text-xs text-zinc-900">
+                            <div class="border-b border-zinc-400/60 pb-2">
+                                <dt class="font-bold uppercase text-zinc-600">Sujeto de Estudio</dt>
+                                <dd class="text-sm font-bold text-black mt-0.5">Elena (Estudiante Universitaria)</dd>
+                            </div>
+                            <div class="border-b border-zinc-400/60 pb-2">
+                                <dt class="font-bold uppercase text-zinc-600">Código del Experimento</dt>
+                                <dd class="text-sm font-bold text-alertRed mt-0.5">ID-99X (Control Social)</dd>
+                            </div>
+                            <div class="border-b border-zinc-400/60 pb-2">
+                                <dt class="font-bold uppercase text-zinc-600">Género y Categoría</dt>
+                                <dd class="text-sm font-bold text-black mt-0.5">Cine y animación / Thriller conspirativo y terror psicológico</dd>
+                            </div>
+                            <div class="border-b border-zinc-400/60 pb-2">
+                                <dt class="font-bold uppercase text-zinc-600">Rol Estratégico (YouTube)</dt>
+                                <dd class="text-xs text-zinc-800 mt-0.5">Detonante narrativo principal. Presenta el conflicto y activa la búsqueda de pistas en TikTok y Spotify.</dd>
+                            </div>
+                            <div>
+                                <dt class="font-bold uppercase text-zinc-600">Estado Actual</dt>
+                                <dd class="mt-1"><span class="stamp-badge text-xs">EXPEDIENTE ABIERTO</span></dd>
+                            </div>
+                        </dl>
+                    </div>
+
+                    <!-- Tarjeta de Carpeta Oficial de Evidencias -->
+                    <div class="bg-zinc-950 border border-zinc-800 p-5 rounded-lg space-y-3">
+                        <div class="flex items-center gap-2 text-paper font-heading uppercase text-sm tracking-wider">
+                            <i class="fa-solid fa-vault text-bloodRed"></i> Repositorio Central de Campaña
+                        </div>
+                        <p class="text-xs text-zinc-400 leading-relaxed">
+                            Accede directamente a los archivos audiovisuales, piezas gráficas y documentos originales alojados en la carpeta oficial del proyecto.
+                        </p>
+                        <a href="https://drive.google.com/drive/folders/1tnipL173EimV6liwsah4yOHMcx6VHOUn?usp=drive_link" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-zinc-900 hover:bg-alertRed text-white border border-zinc-700 hover:border-bloodRed text-xs font-bold uppercase tracking-wider py-3 px-4 rounded transition">
+                            <i class="fa-brands fa-google-drive"></i> Abrir Carpeta General Drive
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SECCIÓN 3: MICROCONTENIDOS E3 (TIKTOK & PODCAST / SPOTIFY)
+             ========================================================= -->
+        <section id="microcontenidos" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-zinc-900 evidence-grid">
+            <div class="max-w-3xl mb-10">
+                <span class="text-xs font-bold uppercase tracking-widest text-bloodRed block mb-1">
+                    Expansión Narrativa Transmedia // Piezas E3
+                </span>
+                <h2 class="font-display text-3xl sm:text-5xl text-white uppercase tracking-wide">
+                    ARCHIVOS CLASIFICADOS Y MICROCONTENIDOS
+                </h2>
+                <p class="text-sm text-zinc-400 mt-2">
+                    Cada plataforma revela piezas distintas del rompecabezas sin repetir información. Explora las evidencias filtradas en <strong class="text-white">TikTok</strong> y las investigaciones forenses en el <strong class="text-white">Podcast (Spotify)</strong>.
+                </p>
+            </div>
+
+            <!-- Filtros interactivos de plataforma y fase -->
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-8 pb-4 border-b border-zinc-800">
+                <div class="flex flex-wrap gap-2" role="tablist">
+                    <button onclick="filterEvidence('all')" id="tab-all" class="evidence-tab px-4 py-2 rounded text-xs font-bold uppercase tracking-wider bg-paper text-black transition">
+                        Todos los Archivos (6)
+                    </button>
+                    <button onclick="filterEvidence('tiktok')" id="tab-tiktok" class="evidence-tab px-4 py-2 rounded text-xs font-bold uppercase tracking-wider bg-zinc-900 text-zinc-300 border border-zinc-700 hover:text-white transition">
+                        <i class="fa-brands fa-tiktok mr-1.5"></i> TikTok: Descubre (Lun/Mié/Vie)
+                    </button>
+                    <button onclick="filterEvidence('podcast')" id="tab-podcast" class="evidence-tab px-4 py-2 rounded text-xs font-bold uppercase tracking-wider bg-zinc-900 text-zinc-300 border border-zinc-700 hover:text-white transition">
+                        <i class="fa-brands fa-spotify mr-1.5 text-phosphor"></i> Podcast: Investiga (Dom/Jue)
+                    </button>
+                </div>
+                <span class="text-[11px] text-zinc-400">
+                    <i class="fa-solid fa-eye text-bloodRed mr-1"></i> Consejo: Haz clic en las barras negras para desclasificar texto oculto. Los controles de audio son simulaciones visuales; consulta los archivos reales en Drive.
+                </span>
+            </div>
+
+            <!-- Grid de Microcontenidos E3 -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <!-- ARCHIVO #01: TIKTOK D-14 (Documento Filtrado ID-99X) -->
+                <article data-platform="tiktok" class="evidence-card paper-sheet p-6 rounded-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center border-b border-zinc-400 pb-3 mb-4">
+                            <span class="px-2.5 py-0.5 bg-black text-white text-[11px] font-bold uppercase tracking-wider">
+                                <i class="fa-brands fa-tiktok mr-1"></i> TIKTOK // FASE EXPECTATIVA (D-14)
+                            </span>
+                            <span class="text-xs font-bold text-alertRed">ARCHIVO #01</span>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-black uppercase mb-2">
+                            Documento Filtrado: Protocolo ID-99X
+                        </h3>
+                        <p class="text-xs text-zinc-800 leading-relaxed mb-4">
+                            Primera filtración publicada por el videobloguero anónimo para despertar curiosidad. Extracto del informe de laboratorio hallado en los servidores universitarios:
+                        </p>
+                        <div class="bg-zinc-200/90 border border-zinc-400 p-4 rounded text-xs text-zinc-900 space-y-2 font-typewriter">
+                            <p><strong>INFORME INTERNO #99X-04:</strong></p>
+                            <p>
+                                "La administración controlada del compuesto <span class="redacted" onclick="this.classList.toggle('revealed')">ID-99X EN SUJETOS UNIVERSITARIOS</span> provoca episodios de sugestionabilidad extrema y <span class="redacted" onclick="this.classList.toggle('revealed')">BROTES DE AGRESIVIDAD INDUCIDA</span> tras 48 horas de exposición."
+                            </p>
+                            <p class="text-[11px] text-alertRed font-bold pt-1">
+                                [Toca los bloques censurados para revelar el contenido]
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-zinc-400 flex items-center justify-between text-xs text-zinc-700">
+                        <span><strong>Formato:</strong> Found Footage / Documento</span>
+                        <span class="font-bold text-black">Objetivo: Despertar sospecha</span>
+                    </div>
+                </article>
+
+                <!-- ARCHIVO #02: TIKTOK D-10 / MARTES (Teléfono Encontrado) -->
+                <article data-platform="tiktok" class="evidence-card bg-charcoal border border-zinc-800 p-6 rounded-lg flex flex-col justify-between shadow-xl">
+                    <div>
+                        <div class="flex justify-between items-center border-b border-zinc-800 pb-3 mb-4">
+                            <span class="px-2.5 py-0.5 bg-zinc-900 border border-zinc-700 text-white text-[11px] font-bold uppercase tracking-wider">
+                                <i class="fa-brands fa-tiktok mr-1 text-bloodRed"></i> TIKTOK // D-10 & MARTES
+                            </span>
+                            <span class="text-xs font-bold text-bloodRed">ARCHIVO #02</span>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-white uppercase mb-2">
+                            Teléfono Encontrado del Científico
+                        </h3>
+                        <p class="text-xs text-zinc-300 leading-relaxed mb-4">
+                            Durante su búsqueda en el campus, el videobloguero encuentra un dispositivo móvil perteneciente a un investigador vinculado al experimento.
+                        </p>
+
+                        <!-- Simulación de pantalla de teléfono encontrado -->
+                        <div class="bg-abyss border border-zinc-700 rounded-lg p-4 space-y-2.5 text-xs">
+                            <div class="flex justify-between text-[10px] text-zinc-500 border-b border-zinc-800 pb-1.5">
+                                <span><i class="fa-solid fa-mobile-screen mr-1"></i> DISPOSITIVO RECUPERADO // 14% BATERÍA</span>
+                                <span class="text-bloodRed">SIN RED</span>
+                            </div>
+                            <div class="bg-zinc-900 p-2.5 rounded border-l-2 border-bloodRed">
+                                <p class="text-[10px] text-zinc-400">MENSAJE BORRADOR — 02:58 AM</p>
+                                <p class="text-zinc-200 mt-0.5">"Elena recibió la dosis equivocada. Si las autoridades de la facultad revisan las cámaras del pabellón, todo el proyecto ID-99X quedará expuesto."</p>
+                            </div>
+                            <p class="text-[11px] text-paper italic">
+                                Pregunta a la comunidad: ¿Quién dejó el teléfono en el pasillo intencionalmente?
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-zinc-800 flex items-center justify-between text-xs text-zinc-400">
+                        <span><strong>Pilar:</strong> Interacción & Misterio</span>
+                        <span class="text-bloodRed font-bold">+1,420 teorías comentadas</span>
+                    </div>
+                </article>
+
+                <!-- ARCHIVO #03: TIKTOK MIÉRCOLES (Grabación Clandestina de Alberto Vega) -->
+                <article data-platform="tiktok" class="evidence-card bg-charcoal border border-zinc-800 p-6 rounded-lg flex flex-col justify-between shadow-xl">
+                    <div>
+                        <div class="flex justify-between items-center border-b border-zinc-800 pb-3 mb-4">
+                            <span class="px-2.5 py-0.5 bg-zinc-900 border border-zinc-700 text-white text-[11px] font-bold uppercase tracking-wider">
+                                <i class="fa-brands fa-tiktok mr-1 text-bloodRed"></i> TIKTOK // MIÉRCOLES & MANTENIMIENTO
+                            </span>
+                            <span class="text-xs font-bold text-bloodRed">ARCHIVO #03</span>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-white uppercase mb-2">
+                            Grabación Clandestina de Alberto Vega
+                        </h3>
+                        <p class="text-xs text-zinc-300 leading-relaxed mb-4">
+                            Nota de voz encriptada extraída del teléfono. <strong class="text-paper">Alberto Vega</strong> advierte sobre la sustancia experimental y las irregularidades ocultadas dentro de la universidad.
+                        </p>
+
+                        <p class="implementation-note">Simulación visual sin audio. La transcripción se muestra debajo.</p>
+<!-- Reproductor de Audio Forense Interactivo -->
+                        <div id="vegaAudioBox" class="bg-abyss border border-alertRed/50 rounded-lg p-4 space-y-3">
+                            <div class="flex items-center justify-between gap-3">
+                                <button onclick="toggleVegaAudio()" id="vegaPlayBtn" aria-label="Activar o pausar la visualización de la grabación" class="w-10 h-10 rounded-full bg-alertRed hover:bg-bloodRed text-white flex items-center justify-center shrink-0 transition">
+                                    <i class="fa-solid fa-play"></i>
+                                </button>
+                                <div class="flex-1">
+                                    <p class="text-xs font-bold text-white">AUDIO_VEGA_ADVERTENCIA.WAV</p>
+                                    <p class="text-[11px] text-zinc-400">Duración: 00:42 • Frecuencia alterada</p>
+                                </div>
+                                <!-- Ondas visuales -->
+                                <div id="vegaWave" class="flex items-end gap-1 h-7 px-2">
+                                    <span class="audio-bar h-2"></span>
+                                    <span class="audio-bar h-4"></span>
+                                    <span class="audio-bar h-3"></span>
+                                    <span class="audio-bar h-6"></span>
+                                    <span class="audio-bar h-2"></span>
+                                    <span class="audio-bar h-5"></span>
+                                    <span class="audio-bar h-3"></span>
+                                </div>
+                            </div>
+                            <blockquote class="text-xs text-zinc-300 italic border-t border-zinc-800 pt-2.5">
+                                "Si alguien encuentra este teléfono, no confíen en el comunicado oficial de la universidad. El ID-99X no es un fármaco experimental, es un protocolo de control..."
+                            </blockquote>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-zinc-800 flex items-center justify-between text-xs text-zinc-400">
+                        <span><strong>Pista clave:</strong> Testimonio de Alberto Vega</span>
+                        <span class="text-paper font-bold">Evidencia verificada</span>
+                    </div>
+                </article>
+
+                <!-- ARCHIVO #04: TIKTOK VIERNES (Reconstrucción de hechos y teorías) -->
+                <article data-platform="tiktok" class="evidence-card paper-sheet p-6 rounded-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center border-b border-zinc-400 pb-3 mb-4">
+                            <span class="px-2.5 py-0.5 bg-black text-white text-[11px] font-bold uppercase tracking-wider">
+                                <i class="fa-brands fa-tiktok mr-1"></i> TIKTOK // VIERNES (COMUNIDAD)
+                            </span>
+                            <span class="text-xs font-bold text-alertRed">ARCHIVO #04</span>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-black uppercase mb-2">
+                            Reconstrucción de los Hechos y Teorías
+                        </h3>
+                        <p class="text-xs text-zinc-800 leading-relaxed mb-4">
+                            Recopilación semanal de contradicciones entre los horarios de las cámaras de seguridad, las declaraciones de testigos y las teorías formuladas por los seguidores del caso.
+                        </p>
+                        <ul class="space-y-2 text-xs text-zinc-900 bg-white/70 p-3.5 rounded border border-zinc-400">
+                            <li><i class="fa-solid fa-magnifying-glass text-alertRed mr-1.5"></i> <strong>Contradicción #1:</strong> El registro oficial marca las 03:17, pero el teléfono de Vega registró actividad a las 03:45.</li>
+                            <li><i class="fa-solid fa-magnifying-glass text-alertRed mr-1.5"></i> <strong>Contradicción #2:</strong> Existen menciones a un "Caso Cero" previo a Elena.</li>
+                        </ul>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-zinc-400 flex items-center justify-between text-xs text-zinc-700">
+                        <span><strong>Frecuencia:</strong> Lun / Mié / Vie</span>
+                        <a href="#investigacion" class="font-bold text-alertRed hover:underline">Enviar mi teoría</a>
+                    </div>
+                </article>
+
+                <!-- ARCHIVO #05: PODCAST EPISODIO 01 (Spotify - Caso Cero y Origen ID-99X) -->
+                <article data-platform="podcast" class="evidence-card bg-zinc-950 border border-zinc-800 p-6 rounded-lg flex flex-col justify-between shadow-xl">
+                    <div>
+                        <div class="flex justify-between items-center border-b border-zinc-800 pb-3 mb-4">
+                            <span class="px-2.5 py-0.5 bg-phosphor/15 border border-phosphor/40 text-phosphor text-[11px] font-bold uppercase tracking-wider">
+                                <i class="fa-brands fa-spotify mr-1"></i> PODCAST // EPISODIO 01
+                            </span>
+                            <span class="text-xs font-bold text-zinc-400">DOMINGOS</span>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-white uppercase mb-2">
+                            Reconstrucción del "Caso Cero" y el ID-99X
+                        </h3>
+                        <p class="text-xs text-zinc-300 leading-relaxed mb-4">
+                            Profundización sonora donde un investigador analiza los antecedentes del experimento, sus efectos neurológicos en el organismo y los patrones observados entre las víctimas antes de Elena.
+                        </p>
+
+                        <!-- Reproductor estilo Spotify -->
+                        <div class="bg-charcoal border border-zinc-800 rounded-lg p-4 space-y-3">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded bg-alertRed/20 border border-alertRed flex items-center justify-center text-bloodRed shrink-0">
+                                    <i class="fa-solid fa-microphone-lines text-xl"></i>
+                                </div>
+                                <div class="min-w-0 flex-1">
+                                    <p class="text-xs font-bold text-white truncate">Ep. 01: Anatomía del Experimento ID-99X</p>
+                                    <p class="text-[11px] text-zinc-400">El Expediente Negro: El Podcast • 28 min</p>
+                                </div>
+                                <button onclick="togglePodcastPlay('ep1')" id="podBtn-ep1" aria-label="Activar o pausar simulación del episodio" class="w-9 h-9 rounded-full bg-phosphor hover:brightness-110 text-black flex items-center justify-center shrink-0 transition">
+                                    <i class="fa-solid fa-play text-xs ml-0.5"></i>
+                                </button>
+                            </div>
+                            <div class="w-full bg-zinc-800 h-1 rounded-full overflow-hidden">
+                                <div id="podBar-ep1" class="bg-phosphor h-full w-1/3 transition-all duration-500"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-zinc-800 flex items-center justify-between text-xs">
+                        <span class="text-zinc-400">Análisis científico y testimonios</span>
+                        <a href="https://drive.google.com/drive/folders/11x-nzZH5wQiKGJM5xl4nNeDteGaJ8Hc3?usp=sharing" target="_blank" rel="noopener noreferrer" class="text-phosphor hover:underline font-bold">
+                            Escuchar en Drive / Spotify <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- ARCHIVO #06: PODCAST EPISODIO 02 (Spotify - Alberto Vega y Control Social) -->
+                <article data-platform="podcast" class="evidence-card bg-zinc-950 border border-zinc-800 p-6 rounded-lg flex flex-col justify-between shadow-xl">
+                    <div>
+                        <div class="flex justify-between items-center border-b border-zinc-800 pb-3 mb-4">
+                            <span class="px-2.5 py-0.5 bg-phosphor/15 border border-phosphor/40 text-phosphor text-[11px] font-bold uppercase tracking-wider">
+                                <i class="fa-brands fa-spotify mr-1"></i> PODCAST // EPISODIO 02
+                            </span>
+                            <span class="text-xs font-bold text-zinc-400">JUEVES ESPECIAL</span>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-white uppercase mb-2">
+                            Alberto Vega y el Control Social Universitario
+                        </h3>
+                        <p class="text-xs text-zinc-300 leading-relaxed mb-4">
+                            Examen forense de la grabación clandestina de Alberto Vega. ¿Quién financió las pruebas dentro de la universidad y qué conexión existe entre los archivos filtrados y el cortometraje?
+                        </p>
+
+                        <!-- Reproductor estilo Spotify -->
+                        <div class="bg-charcoal border border-zinc-800 rounded-lg p-4 space-y-3">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded bg-alertRed/20 border border-alertRed flex items-center justify-center text-bloodRed shrink-0">
+                                    <i class="fa-solid fa-waveform-lines fa-solid fa-radio text-xl"></i>
+                                </div>
+                                <div class="min-w-0 flex-1">
+                                    <p class="text-xs font-bold text-white truncate">Ep. 02: Las Cintas de Alberto Vega</p>
+                                    <p class="text-[11px] text-zinc-400">El Expediente Negro: El Podcast • 34 min</p>
+                                </div>
+                                <button onclick="togglePodcastPlay('ep2')" id="podBtn-ep2" aria-label="Activar o pausar simulación del episodio" class="w-9 h-9 rounded-full bg-phosphor hover:brightness-110 text-black flex items-center justify-center shrink-0 transition">
+                                    <i class="fa-solid fa-play text-xs ml-0.5"></i>
+                                </button>
+                            </div>
+                            <div class="w-full bg-zinc-800 h-1 rounded-full overflow-hidden">
+                                <div id="podBar-ep2" class="bg-phosphor h-full w-1/5 transition-all duration-500"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-zinc-800 flex items-center justify-between text-xs">
+                        <span class="text-zinc-400">Mantenimiento narrativo activo</span>
+                        <a href="https://drive.google.com/drive/folders/11x-nzZH5wQiKGJM5xl4nNeDteGaJ8Hc3?usp=sharing" target="_blank" rel="noopener noreferrer" class="text-phosphor hover:underline font-bold">
+                            Carpeta de Podcast (Drive) <i class="fa-solid fa-arrow-up-right-from-square ml-1"></i>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SECCIÓN 4: LABORATORIO INTERACTIVO Y TEORÍAS (ENGAGEMENT)
+             ========================================================= -->
+        <section id="investigacion" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-zinc-900">
+            <div class="mb-10">
+                <span class="text-xs font-bold uppercase tracking-widest text-bloodRed block mb-1">
+                    Participación Prosumer // Reconstrucción del Caso
+                </span>
+                <h2 class="font-display text-3xl sm:text-5xl text-white uppercase tracking-wide">
+                    TABLERO DE CONEXIONES Y TEORÍAS
+                </h2>
+                <p class="text-sm text-zinc-400 mt-2 max-w-3xl">
+                    Selecciona y conecta las <strong class="text-white">4 evidencias clave</strong> del universo transmedia para desbloquear el informe secreto final, o publica tu propia hipótesis en el muro de investigación.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Panel Izquierdo: Cruzador de Pistas Interactivo -->
+                <div class="lg:col-span-6 bg-charcoal border border-zinc-800 rounded-lg p-6 space-y-6">
+                    <div class="flex items-center justify-between border-b border-zinc-800 pb-3">
+                        <h3 class="font-heading text-xl text-white uppercase">
+                            <i class="fa-solid fa-diagram-project text-bloodRed mr-2"></i> Cruce de Evidencias (4/4)
+                        </h3>
+                        <span id="clueCounterBadge" class="text-xs bg-zinc-900 border border-zinc-700 px-2.5 py-1 rounded text-zinc-300">
+                            0 / 4 conectadas
+                        </span>
+                    </div>
+
+                    <p class="text-xs text-zinc-400">
+                        Activa cada nodo de evidencia encontrada en YouTube, TikTok y Spotify para cruzar los datos:
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <button onclick="toggleClue('elena', this)" class="clue-node text-left p-4 rounded bg-abyss border border-zinc-700 hover:border-bloodRed transition">
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="text-[10px] font-bold text-bloodRed uppercase">NODO 01 // YOUTUBE</span>
+                                <i class="fa-regular fa-square-check text-zinc-500 node-icon"></i>
+                            </div>
+                            <p class="font-bold text-sm text-white">Sujeto: Elena</p>
+                            <p class="text-[11px] text-zinc-400 mt-1">Alteración repentina y ataque en el campus.</p>
+                        </button>
+
+                        <button onclick="toggleClue('id99x', this)" class="clue-node text-left p-4 rounded bg-abyss border border-zinc-700 hover:border-bloodRed transition">
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="text-[10px] font-bold text-bloodRed uppercase">NODO 02 // ARCHIVO D-14</span>
+                                <i class="fa-regular fa-square-check text-zinc-500 node-icon"></i>
+                            </div>
+                            <p class="font-bold text-sm text-white">Compuesto ID-99X</p>
+                            <p class="text-[11px] text-zinc-400 mt-1">Sustancia experimental de control social.</p>
+                        </button>
+
+                        <button onclick="toggleClue('vega', this)" class="clue-node text-left p-4 rounded bg-abyss border border-zinc-700 hover:border-bloodRed transition">
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="text-[10px] font-bold text-bloodRed uppercase">NODO 03 // TIKTOK & PODCAST</span>
+                                <i class="fa-regular fa-square-check text-zinc-500 node-icon"></i>
+                            </div>
+                            <p class="font-bold text-sm text-white">Alberto Vega</p>
+                            <p class="text-[11px] text-zinc-400 mt-1">Grabación clandestina advirtiendo sobre el virus.</p>
+                        </button>
+
+                        <button onclick="toggleClue('telefono', this)" class="clue-node text-left p-4 rounded bg-abyss border border-zinc-700 hover:border-bloodRed transition">
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="text-[10px] font-bold text-bloodRed uppercase">NODO 04 // TIKTOK D-10</span>
+                                <i class="fa-regular fa-square-check text-zinc-500 node-icon"></i>
+                            </div>
+                            <p class="font-bold text-sm text-white">Teléfono del Científico</p>
+                            <p class="text-[11px] text-zinc-400 mt-1">Registros horarios manipulados en el laboratorio.</p>
+                        </button>
+                    </div>
+
+                    <!-- Caja de Archivo Desbloqueado (Aparece al conectar las 4 pistas) -->
+                    <div id="secretUnlockedBox" class="hidden paper-sheet p-5 rounded-sm border-2 border-alertRed animate-fade-in">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="stamp-badge text-xs">DECLASSIFIED // VERDAD REVELADA</span>
+                            <span class="text-[11px] font-bold text-black">NIVEL DE ACCESO: INVESTIGADOR</span>
+                        </div>
+                        <h4 class="font-heading text-lg font-bold text-black uppercase">
+                            CONCLUSIÓN DEL CRUCE DE ARCHIVOS:
+                        </h4>
+                        <p class="text-xs text-zinc-900 leading-relaxed mt-1">
+                            Elena no actuó por voluntad propia. Los registros del <strong>teléfono del científico</strong> confirman que fue expuesta al compuesto <strong>ID-99X</strong> como parte de una prueba encubierta documentada por <strong>Alberto Vega</strong>. El "Caso Cero" demuestra que la universidad encubrió al menos tres incidentes previos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Panel Derecho: Muro de Teorías del Investigador -->
+                <div class="lg:col-span-6 bg-charcoal border border-zinc-800 rounded-lg p-6 flex flex-col justify-between space-y-5">
+                    <div>
+                        <div class="flex items-center justify-between border-b border-zinc-800 pb-3 mb-4">
+                            <h3 class="font-heading text-xl text-white uppercase">
+                                <i class="fa-solid fa-file-signature text-bloodRed mr-2"></i> Bitácora de Teorías Públicas
+                            </h3>
+                            <span class="text-[11px] text-zinc-400">Comunidad de Investigadores</span>
+                        </div>
+
+                        <p class="implementation-note">Bitácora personal: las nuevas teorías se guardan únicamente en este navegador. Los comentarios iniciales son ejemplos del universo narrativo.</p>
+<!-- Formulario para agregar teoría -->
+                        <form id="theoryForm" class="space-y-3 mb-6">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <input type="text" id="investigatorAlias" aria-label="Tu alias" maxlength="60" required placeholder="Tu alias (ej. Daniel_R20)" class="w-full bg-abyss border border-zinc-700 rounded px-3 py-2 text-xs text-white focus:outline-none focus:border-bloodRed">
+                                <select id="theoryPlatform" aria-label="Plataforma de la pista" class="w-full bg-abyss border border-zinc-700 rounded px-3 py-2 text-xs text-zinc-300 focus:outline-none focus:border-bloodRed">
+                                    <option value="YouTube (Cortometraje)">Pista de: YouTube (Cortometraje)</option>
+                                    <option value="TikTok (Teléfono / Vega)">Pista de: TikTok (Teléfono / Vega)</option>
+                                    <option value="Spotify (Podcast ID-99X)">Pista de: Spotify (Podcast ID-99X)</option>
+                                </select>
+                            </div>
+                            <textarea id="theoryText" aria-label="Tu teoría" maxlength="2000" rows="2" required placeholder="Escribe tu hipótesis o conexión descubierta sobre el caso de Elena y el ID-99X..." class="w-full bg-abyss border border-zinc-700 rounded px-3 py-2 text-xs text-white focus:outline-none focus:border-bloodRed"></textarea>
+                            <button type="submit" class="w-full bg-alertRed hover:bg-bloodRed text-white font-heading uppercase text-xs tracking-wider py-2.5 px-4 rounded transition">
+                                <i class="fa-solid fa-paper-plane mr-1.5"></i> Registrar Teoría en el Expediente
+                            </button>
+                        </form>
+
+                        <!-- Lista de teorías -->
+                        <div id="theoriesList" class="space-y-3 max-h-60 overflow-y-auto pr-1">
+                            <!-- Teorías precargadas realistas basadas en los Buyer Personas del PDF -->
+                            <div class="bg-abyss border border-zinc-800 p-3.5 rounded text-xs">
+                                <div class="flex justify-between items-center text-[11px] mb-1">
+                                    <span class="font-bold text-paper">@Daniel_Ramirez20</span>
+                                    <span class="text-bloodRed">TikTok (Teléfono / Vega)</span>
+                                </div>
+                                <p class="text-zinc-300">Si comparas el código de fecha del cortometraje (03:17:26) con el audio de Alberto Vega en TikTok, se escucha una alarma de laboratorio de fondo.</p>
+                            </div>
+                            <div class="bg-abyss border border-zinc-800 p-3.5 rounded text-xs">
+                                <div class="flex justify-between items-center text-[11px] mb-1">
+                                    <span class="font-bold text-paper">@NicolasV_Forense</span>
+                                    <span class="text-phosphor">Spotify (Podcast ID-99X)</span>
+                                </div>
+                                <p class="text-zinc-300">En el episodio sobre el Caso Cero mencionan síntomas idénticos a los de Elena antes del ataque. El teléfono encontrado pertenecía al supervisor del turno noche.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SECCIÓN 5: ECOSISTEMA DE REDES SOCIALES Y CRÉDITOS
+             ========================================================= -->
+        <section id="redes-creditos" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-zinc-900">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-bloodRed">Conexión Multiplataforma</span>
+                <h2 class="font-display text-3xl sm:text-5xl text-white uppercase tracking-wide mt-1">
+                    CANALES OFICIALES DE LA CAMPAÑA
+                </h2>
+                <p class="text-xs sm:text-sm text-zinc-400 mt-2">
+                    Sigue el desarrollo de la investigación en tiempo real a través de nuestras plataformas activas y repositorios de evidencia.
+                </p>
+            </div>
+
+            <!-- Tarjetas de Redes Sociales -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-16">
+                <!-- YouTube -->
+                <a href="#pieza-central" class="group bg-charcoal border border-zinc-800 hover:border-bloodRed p-6 rounded-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-lg bg-red-950/60 border border-bloodRed/40 flex items-center justify-center text-bloodRed text-2xl mb-4 group-hover:scale-110 transition">
+                            <i class="fa-brands fa-youtube"></i>
+                        </div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">REVELA // DETONANTE</span>
+                        <h3 class="font-heading text-xl text-white uppercase mt-1">YouTube Oficial</h3>
+                        <p class="text-xs text-zinc-400 mt-2">Cortometraje principal y tráiler teaser del caso de Elena y el ID-99X.</p>
+                    </div>
+                    <span class="mt-4 text-xs font-bold text-bloodRed group-hover:underline">@ElExpedienteNegro</span>
+                </a>
+
+                <!-- TikTok -->
+                <a href="#microcontenidos" onclick="filterEvidence('tiktok')" class="group bg-charcoal border border-zinc-800 hover:border-white p-6 rounded-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-lg bg-zinc-900 border border-zinc-700 flex items-center justify-center text-white text-2xl mb-4 group-hover:scale-110 transition">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">DESCUBRE // EVIDENCIAS</span>
+                        <h3 class="font-heading text-xl text-white uppercase mt-1">TikTok Investigación</h3>
+                        <p class="text-xs text-zinc-400 mt-2">Found footage, teléfono encontrado y grabaciones de Alberto Vega (Lun/Mié/Vie).</p>
+                    </div>
+                    <span class="mt-4 text-xs font-bold text-paper group-hover:underline">@elexpedientenegro.id99x</span>
+                </a>
+
+                <!-- Spotify / Podcast -->
+                <a href="https://drive.google.com/drive/folders/11x-nzZH5wQiKGJM5xl4nNeDteGaJ8Hc3?usp=sharing" target="_blank" rel="noopener noreferrer" class="group bg-charcoal border border-zinc-800 hover:border-phosphor p-6 rounded-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-lg bg-emerald-950/60 border border-phosphor/40 flex items-center justify-center text-phosphor text-2xl mb-4 group-hover:scale-110 transition">
+                            <i class="fa-brands fa-spotify"></i>
+                        </div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">INVESTIGA // ANÁLISIS</span>
+                        <h3 class="font-heading text-xl text-white uppercase mt-1">Podcast en Spotify</h3>
+                        <p class="text-xs text-zinc-400 mt-2">Reconstrucción del Caso Cero, entrevistas y análisis científico (Domingos).</p>
+                    </div>
+                    <span class="mt-4 text-xs font-bold text-phosphor group-hover:underline">Escuchar Episodios</span>
+                </a>
+
+                <!-- Google Drive Evidencias -->
+                <a href="https://drive.google.com/drive/folders/1tnipL173EimV6liwsah4yOHMcx6VHOUn?usp=drive_link" target="_blank" rel="noopener noreferrer" class="group bg-charcoal border border-zinc-800 hover:border-paper p-6 rounded-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-lg bg-zinc-900 border border-zinc-700 flex items-center justify-center text-paper text-2xl mb-4 group-hover:scale-110 transition">
+                            <i class="fa-brands fa-google-drive"></i>
+                        </div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">ARCHIVO // DESCLASIFICADO</span>
+                        <h3 class="font-heading text-xl text-white uppercase mt-1">Carpeta de Evidencias</h3>
+                        <p class="text-xs text-zinc-400 mt-2">Acceso directo al repositorio audiovisual y piezas gráficas del proyecto.</p>
+                    </div>
+                    <span class="mt-4 text-xs font-bold text-paper group-hover:underline">Abrir Google Drive</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================================
+         FOOTER OFICIAL: CRÉDITOS DEL EQUIPO Y CIERRE DE EXPEDIENTE
+         ========================================================= -->
+    <footer class="bg-zinc-950 border-t-2 border-zinc-800 py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="paper-sheet p-6 sm:p-8 rounded-sm">
+                <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 border-b-2 border-black pb-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-alertRed">PROYECTO DE INVESTIGACIÓN TRANSMEDIA</span>
+                        <h2 class="font-display text-3xl sm:text-4xl text-black uppercase tracking-wide mt-1">
+                            EL EXPEDIENTE NEGRO // ID-99X
+                        </h2>
+                        <p class="text-xs text-zinc-800 mt-1 font-bold">
+                            “Cada visualización es una nueva pista. El expediente sigue abierto.”
+                        </p>
+                    </div>
+                    <div class="stamp-badge text-sm">
+                        ARCHIVO OFICIAL DE CAMPAÑA
+                    </div>
+                </div>
+
+                <!-- Integrantes del equipo (Página 2 del PDF) -->
+                <div class="pt-6">
+                    <p class="text-xs font-bold uppercase tracking-widest text-zinc-700 mb-4">
+                        Equipo de Investigación y Producción (Integrantes):
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <div class="bg-white/75 border border-zinc-400 p-3.5 rounded-sm">
+                            <span class="text-[10px] font-bold text-alertRed block">INVESTIGADOR 01</span>
+                            <p class="font-heading text-lg font-bold text-black uppercase">Joao Laurente</p>
+                        </div>
+                        <div class="bg-white/75 border border-zinc-400 p-3.5 rounded-sm">
+                            <span class="text-[10px] font-bold text-alertRed block">INVESTIGADOR 02</span>
+                            <p class="font-heading text-lg font-bold text-black uppercase">Franko Amyr Muñoz</p>
+                        </div>
+                        <div class="bg-white/75 border border-zinc-400 p-3.5 rounded-sm">
+                            <span class="text-[10px] font-bold text-alertRed block">INVESTIGADOR 03</span>
+                            <p class="font-heading text-lg font-bold text-black uppercase">Italo Gonzales</p>
+                        </div>
+                        <div class="bg-white/75 border border-zinc-400 p-3.5 rounded-sm">
+                            <span class="text-[10px] font-bold text-alertRed block">INVESTIGADOR 04</span>
+                            <p class="font-heading text-lg font-bold text-black uppercase">Francisco Arrieta</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-zinc-400 flex flex-col sm:flex-row justify-between items-center text-[11px] text-zinc-700 gap-2">
+                    <span>Ecosistema Digital Transmedia • Narrativa de Thriller Conspirativo y Terror Psicológico</span>
+                    <span>Lima, Perú • Todos los archivos desclasificados</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         LÓGICA INTERACTIVA (JAVASCRIPT)
+         ========================================================= -->
+    <script src="app.js"></script>
+</body>
+</html>
