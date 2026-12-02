@@ -1,0 +1,700 @@
+﻿/* ============================================================
+   EL EXPEDIENTE NEGRO â€” MOTION LAYER
+   CinemÃ¡tica de archivo clandestino: revelados, grano, barrido,
+   intro de expediente y microinteracciones. Todo se activa solo
+   si <html> lleva la clase .motion (la aÃ±ade el script inline).
+   ============================================================ */
+
+html.motion { scroll-behavior: smooth; }
+
+/* ------------------------------------------------------------
+   1. REVELADOS POR SCROLL
+   Solo se ocultan los bloques declarados. Si motion.js no llega
+   a ejecutarse, el fallback retira .motion a los 3 s y todo
+   vuelve a ser visible.
+   ------------------------------------------------------------ */
+html.motion .access-strip > a,
+html.motion .noir-story > .story-copy,
+html.motion .noir-story > .story-code,
+html.motion .journey-strip > div,
+html.motion [id="pieza-central"] > .flex,
+html.motion [id="pieza-central"] .grid > *,
+html.motion [id="microcontenidos"] > .max-w-3xl,
+html.motion [id="microcontenidos"] > .flex,
+html.motion [id="microcontenidos"] .evidence-card,
+html.motion [id="investigacion"] > .mb-10,
+html.motion [id="investigacion"] > .grid > *,
+html.motion [id="redes-creditos"] > .text-center,
+html.motion [id="redes-creditos"] .grid > a,
+html.motion [id="equipo"] .paper-sheet > div,
+html.motion [id="equipo"] .grid > div {
+  opacity: 0;
+  translate: 0 26px;
+  transition:
+    opacity .8s cubic-bezier(.16, 1, .3, 1) var(--mx-d, 0s),
+    translate .9s cubic-bezier(.16, 1, .3, 1) var(--mx-d, 0s),
+    transform .25s ease,
+    border-color .25s ease,
+    box-shadow .25s ease,
+    background-color .25s ease;
+}
+
+html.motion .mx-in.mx-in.mx-in {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* Las tarjetas de evidencia ya tenÃ­an su propio hover: lo conservamos. */
+html.motion [id="microcontenidos"] .evidence-card.mx-in:hover,
+html.motion [id="microcontenidos"] .evidence-card:hover {
+  translate: 0 -4px;
+}
+
+/* ------------------------------------------------------------
+   2. HERO: CAPAS, TIPOGRAFÃA Y PARALLAX
+   ------------------------------------------------------------ */
+.mx-hero-bg,
+.mx-hero-sweep {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.mx-hero-bg {
+  inset: -4%;
+  background-position: center 45%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  z-index: -1;
+  transform: scale(1.02);
+  filter: saturate(.92) contrast(1.04);
+  animation: mx-drift 30s ease-in-out infinite alternate;
+}
+
+.mx-hero-sweep {
+  left: 0;
+  right: 0;
+  top: -160px;
+  height: 140px;
+  z-index: 1;
+  background: linear-gradient(180deg, transparent, rgba(255, 255, 255, .055), transparent);
+  animation: mx-hero-sweep 8.5s linear infinite;
+}
+
+html.motion .noir-hero h1,
+html.motion .noir-hero .hero-kicker,
+html.motion .noir-hero .hero-file,
+html.motion .noir-hero .hero-bottom-caption {
+  translate: 0 calc(var(--mx-p, 0) * -34px);
+}
+
+/* Entrada del bloque "EL EXPEDIENTE" */
+html.motion .noir-hero h1 > span {
+  opacity: 0;
+  translate: 0 20px;
+  filter: blur(9px);
+}
+
+html.motion .noir-hero.mx-live h1 > span {
+  opacity: 1;
+  translate: 0 0;
+  filter: blur(0);
+  transition:
+    opacity .9s ease .25s,
+    translate 1s cubic-bezier(.16, 1, .3, 1) .25s,
+    filter .9s ease .25s;
+}
+
+/* Letras de NEGRO */
+html.motion .noir-hero h1 strong .mx-ltr {
+  display: inline-block;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  color: inherit;
+  text-shadow: inherit;
+  opacity: 0;
+  transform: translate3d(0, .42em, 0) rotateX(-68deg);
+  transform-origin: 50% 100%;
+  will-change: transform, opacity;
+}
+
+html.motion .noir-hero.mx-live h1 strong .mx-ltr {
+  opacity: 1;
+  transform: none;
+  transition:
+    transform .95s cubic-bezier(.16, 1, .3, 1) calc(.34s + var(--i, 0) * .075s),
+    opacity .7s ease calc(.34s + var(--i, 0) * .075s);
+}
+
+/* Kicker: escritura de archivo */
+html.motion .noir-hero .hero-kicker {
+  opacity: 0;
+  clip-path: inset(0 100% 0 0);
+}
+
+html.motion .noir-hero.mx-live .hero-kicker {
+  opacity: 1;
+  clip-path: inset(0 0 0 0);
+  transition:
+    clip-path 1.15s steps(24, end) .12s,
+    opacity .3s ease .12s;
+}
+
+/* Acciones y ficha */
+html.motion .noir-hero .noir-hero-actions {
+  opacity: 0;
+  translate: 0 18px;
+}
+
+html.motion .noir-hero.mx-live .noir-hero-actions {
+  opacity: 1;
+  translate: 0 0;
+  transition:
+    opacity .8s ease .68s,
+    translate .9s cubic-bezier(.16, 1, .3, 1) .68s;
+}
+
+html.motion .noir-hero .hero-file {
+  opacity: 0;
+}
+
+html.motion .noir-hero.mx-live .hero-file {
+  opacity: 1;
+  animation: mx-flicker 6s .9s infinite;
+}
+
+html.motion .noir-hero .hero-bottom-caption {
+  opacity: 0;
+  letter-spacing: 4.6px;
+}
+
+html.motion .noir-hero.mx-live .hero-bottom-caption {
+  opacity: 1;
+  letter-spacing: 2px;
+  transition:
+    opacity 1.2s ease .9s,
+    letter-spacing 1.6s cubic-bezier(.16, 1, .3, 1) .9s;
+}
+
+/* ------------------------------------------------------------
+   3. GRANO + SCANLINES GLOBALES
+   ------------------------------------------------------------ */
+.mx-grain,
+.mx-scan {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 79;
+  opacity: 0;
+}
+
+html.motion .mx-grain {
+  opacity: .055;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.86' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: mx-grain 1.1s steps(4) infinite;
+  mix-blend-mode: multiply;
+}
+
+html.motion .mx-scan {
+  opacity: .1;
+  z-index: 78;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, .38) 0,
+    rgba(0, 0, 0, .38) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+  mix-blend-mode: multiply;
+}
+
+html.motion .mx-scan::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 26vh;
+  top: -30vh;
+  background: linear-gradient(180deg, transparent, rgba(255, 250, 235, .05), transparent);
+  animation: mx-scanband 11s linear infinite;
+}
+
+/* ------------------------------------------------------------
+   4. BARRA DE PROGRESO, VOLVER ARRIBA Y LINTERNA
+   ------------------------------------------------------------ */
+.mx-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 95;
+  pointer-events: none;
+  background: rgba(11, 11, 11, .08);
+}
+
+.mx-progress i {
+  display: block;
+  height: 100%;
+  transform-origin: 0 50%;
+  transform: scaleX(var(--mx-progress, 0));
+  background: linear-gradient(90deg, #7d1b18, #c22a24 60%, #f0d9b5);
+  box-shadow: 0 0 12px rgba(194, 42, 36, .55);
+}
+
+.mx-top {
+  position: fixed;
+  left: 18px;
+  bottom: 18px;
+  z-index: 70;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #a8231f;
+  border-radius: 50%;
+  background: rgba(8, 8, 8, .88);
+  color: #efece5;
+  font-size: 17px;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0;
+  translate: 0 14px;
+  pointer-events: none;
+  transition:
+    opacity .35s ease,
+    translate .35s cubic-bezier(.16, 1, .3, 1),
+    background-color .2s ease,
+    border-color .2s ease;
+}
+
+.mx-top::after {
+  content: "SUBIR";
+  position: absolute;
+  left: 54px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+  color: #8a857c;
+  opacity: 0;
+  transition: opacity .2s ease;
+}
+
+.mx-top:hover,
+.mx-top:focus-visible {
+  background: #a8231f;
+  border-color: #a8231f;
+}
+
+.mx-top:hover::after,
+.mx-top:focus-visible::after { opacity: 1; }
+
+.mx-top.is-on {
+  opacity: 1;
+  translate: 0 0;
+  pointer-events: auto;
+}
+
+.mx-light {
+  position: fixed;
+  inset: 0;
+  z-index: 77;
+  pointer-events: none;
+  opacity: 0;
+  mix-blend-mode: screen;
+  background: radial-gradient(
+    340px circle at var(--mx-x, 50%) var(--mx-y, 50%),
+    rgba(255, 245, 220, .12),
+    rgba(255, 245, 220, .04) 45%,
+    transparent 72%
+  );
+  transition: opacity .35s ease;
+}
+
+.mx-light.is-on { opacity: 1; }
+
+/* ------------------------------------------------------------
+   5. INTRO "EXPEDIENTE ABIERTO"
+   ------------------------------------------------------------ */
+body.mx-lock { overflow: hidden; }
+
+.mx-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #070707;
+  color: #efece5;
+  pointer-events: none;
+  overflow: hidden;
+  animation: mx-intro-lift .55s cubic-bezier(.76, 0, .24, 1) .95s forwards;
+}
+
+.mx-intro::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, .035) 0,
+    rgba(255, 255, 255, .035) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+  opacity: .5;
+}
+
+.mx-intro::after {
+  content: "";
+  position: absolute;
+  inset: 18px;
+  border: 1px solid rgba(239, 236, 229, .14);
+}
+
+.mx-intro__inner {
+  position: relative;
+  text-align: center;
+  max-width: 520px;
+  width: 100%;
+}
+
+.mx-intro__kicker {
+  display: block;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: #8a857c;
+  opacity: 0;
+  animation: mx-intro-fade .4s ease .1s forwards;
+}
+
+.mx-intro__title {
+  display: block;
+  margin: 18px 0 16px;
+  font-family: 'Oswald', Impact, sans-serif;
+  font-size: clamp(30px, 9vw, 62px);
+  font-weight: 700;
+  line-height: .92;
+  letter-spacing: 7px;
+  text-transform: uppercase;
+  color: #efece5;
+  opacity: 0;
+  translate: 0 12px;
+  animation: mx-intro-title .7s cubic-bezier(.16, 1, .3, 1) .18s forwards;
+}
+
+.mx-intro__rule {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: rgba(239, 236, 229, .14);
+  overflow: hidden;
+}
+
+.mx-intro__rule i {
+  display: block;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #7d1b18, #c22a24);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  animation: mx-intro-rule .75s cubic-bezier(.76, 0, .24, 1) .3s forwards;
+}
+
+.mx-intro__status {
+  display: block;
+  margin-top: 14px;
+  font-family: 'Courier Prime', 'Courier New', monospace;
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #bdb8ac;
+  animation: mx-intro-blink .5s steps(1) .1s 3;
+}
+
+/* ------------------------------------------------------------
+   6. MICROINTERACCIONES
+   ------------------------------------------------------------ */
+html.motion .noir-button {
+  position: relative;
+  overflow: hidden;
+}
+
+html.motion .noir-button::after {
+  content: "";
+  position: absolute;
+  top: -20%;
+  bottom: -20%;
+  left: -70%;
+  width: 45%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .3), transparent);
+  transform: skewX(-18deg);
+  pointer-events: none;
+  transition: left .55s ease;
+}
+
+html.motion .noir-button:hover::after,
+html.motion .noir-button:focus-visible::after {
+  left: 130%;
+}
+
+/* Barrido de la franja de accesos */
+html.motion .access-strip > a::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -40%;
+  width: 35%;
+  z-index: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .07), transparent);
+  transform: skewX(-16deg);
+  transition: left .7s ease;
+  pointer-events: none;
+}
+
+html.motion .access-strip > a:hover::before { left: 115%; }
+
+html.motion .access-strip > a i,
+html.motion .access-strip > a > div {
+  position: relative;
+  z-index: 1;
+}
+
+/* Redacted: la tinta se revela */
+html.motion .redacted {
+  transition: background-color .28s ease, color .28s ease;
+}
+
+html.motion .redacted.revealed {
+  animation: mx-declassify .55s ease;
+}
+
+/* Tarjetas de canales: halo rojo al pasar */
+html.motion [id="redes-creditos"] .grid > a {
+  transition:
+    opacity .8s cubic-bezier(.16, 1, .3, 1) var(--mx-d, 0s),
+    translate .9s cubic-bezier(.16, 1, .3, 1) var(--mx-d, 0s),
+    border-color .25s ease,
+    box-shadow .35s ease,
+    transform .35s ease;
+}
+
+html.motion [id="redes-creditos"] .grid > a:hover,
+html.motion [id="redes-creditos"] .grid > a:focus-visible {
+  box-shadow: 0 18px 44px rgba(0, 0, 0, .5), 0 0 0 1px rgba(194, 42, 36, .35);
+  transform: translateY(-4px);
+}
+
+html.motion [id="redes-creditos"] .grid > a i {
+  transition: transform .35s cubic-bezier(.16, 1, .3, 1);
+}
+
+html.motion [id="redes-creditos"] .grid > a:hover i {
+  transform: scale(1.12) rotate(-4deg);
+}
+
+/* Equipo: ficha que se endereza */
+html.motion [id="equipo"] .grid > div {
+  transition:
+    opacity .8s cubic-bezier(.16, 1, .3, 1) var(--mx-d, 0s),
+    translate .9s cubic-bezier(.16, 1, .3, 1) var(--mx-d, 0s),
+    transform .3s ease,
+    background-color .3s ease;
+}
+
+html.motion [id="equipo"] .grid > div:hover {
+  transform: translateY(-3px) rotate(-.6deg);
+  background: #fffdf7;
+}
+
+/* Cabecera al hacer scroll */
+html.motion .editorial-header.mx-scrolled {
+  background: rgba(233, 231, 227, .96);
+  box-shadow: 0 14px 34px rgba(8, 8, 8, .12);
+}
+
+/* MenÃº mÃ³vil: entrada escalonada */
+html.motion #mobileMenu:not(.hidden) {
+  animation: mx-menu-in .3s cubic-bezier(.16, 1, .3, 1);
+}
+
+html.motion #mobileMenu:not(.hidden) .mobile-link {
+  animation: mx-menu-item .42s cubic-bezier(.16, 1, .3, 1) backwards;
+}
+
+html.motion #mobileMenu:not(.hidden) .mobile-link:nth-child(1) { animation-delay: .03s; }
+html.motion #mobileMenu:not(.hidden) .mobile-link:nth-child(2) { animation-delay: .07s; }
+html.motion #mobileMenu:not(.hidden) .mobile-link:nth-child(3) { animation-delay: .11s; }
+html.motion #mobileMenu:not(.hidden) .mobile-link:nth-child(4) { animation-delay: .15s; }
+html.motion #mobileMenu:not(.hidden) .mobile-link:nth-child(5) { animation-delay: .19s; }
+html.motion #mobileMenu:not(.hidden) .mobile-link:nth-child(6) { animation-delay: .23s; }
+
+/* Apertura del expediente completo */
+html.motion #caso-completo[open] #caso-documento {
+  animation: mx-panel-in .75s cubic-bezier(.16, 1, .3, 1);
+}
+
+html.motion #caso-completo[open] > summary b {
+  animation: mx-plus .5s ease;
+}
+
+/* ------------------------------------------------------------
+   7. KEYFRAMES
+   ------------------------------------------------------------ */
+@keyframes mx-drift {
+  from { transform: scale(1.02) translate3d(-.6%, .4%, 0); }
+  to   { transform: scale(1.075) translate3d(.8%, -1%, 0); }
+}
+
+@keyframes mx-hero-sweep {
+  0%   { transform: translateY(0); opacity: 0; }
+  8%   { opacity: 1; }
+  92%  { opacity: 1; }
+  100% { transform: translateY(calc(100vh + 320px)); opacity: 0; }
+}
+
+@keyframes mx-flicker {
+  0%, 4%, 8%, 100% { opacity: 1; }
+  5%   { opacity: .45; }
+  6%   { opacity: 1; }
+  7%   { opacity: .72; }
+  46%  { opacity: 1; }
+  47%  { opacity: .55; }
+  48%  { opacity: 1; }
+  78%  { opacity: .86; }
+  79%  { opacity: 1; }
+}
+
+@keyframes mx-grain {
+  0%   { transform: translate3d(0, 0, 0); }
+  25%  { transform: translate3d(-2%, 1%, 0); }
+  50%  { transform: translate3d(1%, -2%, 0); }
+  75%  { transform: translate3d(-1%, -1%, 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}
+
+@keyframes mx-scanband {
+  0%   { transform: translateY(0); }
+  100% { transform: translateY(130vh); }
+}
+
+@keyframes mx-intro-title {
+  0%   { opacity: 0; translate: 0 16px; letter-spacing: 16px; }
+  100% { opacity: 1; translate: 0 0; letter-spacing: 7px; }
+}
+
+@keyframes mx-intro-fade {
+  to { opacity: 1; }
+}
+
+@keyframes mx-intro-rule {
+  to { transform: scaleX(1); }
+}
+
+@keyframes mx-intro-blink {
+  0%, 49%   { opacity: 1; }
+  50%, 100% { opacity: .25; }
+}
+
+@keyframes mx-intro-lift {
+  0%   { clip-path: inset(0 0 0 0); opacity: 1; }
+  99%  { clip-path: inset(0 0 100% 0); opacity: 1; }
+  100% { clip-path: inset(0 0 100% 0); opacity: 0; }
+}
+
+@keyframes mx-declassify {
+  0%   { background-color: #888; color: #888; filter: blur(0); }
+  35%  { background-color: #c22a24; color: #f7e9d2; filter: blur(1.2px); }
+  100% { background-color: #e9e7e3; color: #111; filter: blur(0); }
+}
+
+@keyframes mx-menu-in {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes mx-menu-item {
+  from { opacity: 0; translate: -12px 0; }
+  to   { opacity: 1; translate: 0 0; }
+}
+
+@keyframes mx-panel-in {
+  from { opacity: 0; translate: 0 24px; }
+  to   { opacity: 1; translate: 0 0; }
+}
+
+@keyframes mx-plus {
+  0%   { transform: rotate(0); }
+  50%  { transform: rotate(180deg); opacity: .4; }
+  100% { transform: rotate(360deg); }
+}
+
+/* ------------------------------------------------------------
+   8. ACCESIBILIDAD: MOVIMIENTO REDUCIDO
+   ------------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  html.motion .access-strip > a,
+  html.motion .noir-story > .story-copy,
+  html.motion .noir-story > .story-code,
+  html.motion .journey-strip > div,
+  html.motion [id="pieza-central"] > .flex,
+  html.motion [id="pieza-central"] .grid > *,
+  html.motion [id="microcontenidos"] > .max-w-3xl,
+  html.motion [id="microcontenidos"] > .flex,
+  html.motion [id="microcontenidos"] .evidence-card,
+  html.motion [id="investigacion"] > .mb-10,
+  html.motion [id="investigacion"] > .grid > *,
+  html.motion [id="redes-creditos"] > .text-center,
+  html.motion [id="redes-creditos"] .grid > a,
+  html.motion [id="equipo"] .paper-sheet > div,
+  html.motion [id="equipo"] .grid > div,
+  html.motion .noir-hero h1 > span,
+  html.motion .noir-hero h1 strong .mx-ltr,
+  html.motion .noir-hero .hero-kicker,
+  html.motion .noir-hero .hero-file,
+  html.motion .noir-hero .noir-hero-actions,
+  html.motion .noir-hero .hero-bottom-caption {
+    opacity: 1 !important;
+    translate: none !important;
+    transform: none !important;
+    filter: none !important;
+    clip-path: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .mx-hero-bg,
+  .mx-hero-sweep,
+  .mx-scan,
+  .mx-scan::after,
+  .mx-grain,
+  .mx-light,
+  .mx-intro {
+    animation: none !important;
+  }
+
+  .mx-intro { display: none !important; }
+  .mx-scan,
+  .mx-grain,
+  .mx-light { display: none !important; }
+  .mx-top { transition: none; }
+}
+
+/* En pantallas tÃ¡ctiles no hay linterna ni hover 3D. */
+@media (hover: none), (pointer: coarse) {
+  .mx-light { display: none; }
+}
+
+/* La linterna solo se muestra si JS la activa. */
+@media (hover: hover) and (pointer: fine) {
+  .mx-light { display: block; }
+}

@@ -20,7 +20,12 @@
 
     <script src="theme.js"></script>
 
-    <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="editorial.css">
+    <!-- Capa de movimiento: activa antes del primer pintado y con fallback de 3 s -->
+    <script>
+    (function(){try{var d=document.documentElement;if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('motion');window.__motionTimer=setTimeout(function(){d.classList.remove('motion');},3000);}catch(e){}})();
+    </script>
+
+    <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="editorial.css"><link rel="stylesheet" href="motion.css">
 </head>
 <body class="antialiased selection:bg-alertRed selection:text-white">
 
@@ -44,13 +49,13 @@
          ========================================================= -->
     
 <a class="skip-link" href="#inicio">Saltar al contenido</a>
-<div class="masthead"><span>LA VERDAD NO DESAPARECE. ALGUIEN LA ESCONDE.</span><div><a href="#microcontenidos">ARCHIVOS E3</a><span>·</span><a href="#equipo">EL EQUIPO</a><span>·</span><span>ID-99X</span></div></div>
+<div class="masthead"><span>LA VERDAD NO DESAPARECE. ALGUIEN LA ESCONDE.</span><div><a href="#microcontenidos">ARCHIVOS / PIEZAS</a><span>·</span><a href="#equipo">EL EQUIPO</a><span>·</span><span>ID-99X</span></div></div>
 <header class="editorial-header">
  <nav class="nav-left" aria-label="Navegación principal"><a href="#inicio">INICIO</a><a href="#historia">EL CASO</a><a href="#pieza-central">CORTOMETRAJE</a></nav>
  <a href="#inicio" class="wordmark" aria-label="El Expediente Negro, inicio"><strong>EXPEDIENTE</strong><span>N E G R O</span></a>
  <nav class="nav-right" aria-label="Explorar"><a href="#microcontenidos"><i class="fa-regular fa-folder" aria-hidden="true"></i> ARCHIVOS</a><a href="#investigacion"><i class="fa-solid fa-fingerprint" aria-hidden="true"></i> INVESTIGAR</a></nav>
  <button id="mobileMenuBtn" class="menu-toggle" aria-label="Abrir menú" aria-controls="mobileMenu" aria-expanded="false"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
- <nav id="mobileMenu" class="hidden" aria-label="Navegación móvil"><a class="mobile-link" href="#inicio">Inicio</a><a class="mobile-link" href="#historia">El caso</a><a class="mobile-link" href="#pieza-central">Cortometraje</a><a class="mobile-link" href="#microcontenidos">Archivos E3</a><a class="mobile-link" href="#investigacion">Laboratorio</a><a class="mobile-link" href="#equipo">Equipo</a></nav>
+ <nav id="mobileMenu" class="hidden" aria-label="Navegación móvil"><a class="mobile-link" href="#inicio">Inicio</a><a class="mobile-link" href="#historia">El caso</a><a class="mobile-link" href="#pieza-central">Cortometraje</a><a class="mobile-link" href="#microcontenidos">Archivos / Piezas</a><a class="mobile-link" href="#investigacion">Laboratorio</a><a class="mobile-link" href="#equipo">Equipo</a></nav>
 </header>
 
     <!-- =========================================================
@@ -60,7 +65,7 @@
         
 <section class="noir-hero" id="inicio" aria-labelledby="noir-title">
  <div class="hero-kicker">UN EXPERIMENTO.<br>UNA UNIVERSIDAD.<br>NINGUNA COINCIDENCIA.<span></span></div>
- <h1 id="noir-title"><span>EL EXPEDIENTE</span><strong>NEGRO</strong></h1>
+ <h1 id="noir-title" aria-label="El Expediente Negro"><span>EL EXPEDIENTE</span><strong>NEGRO</strong></h1>
  <div class="noir-hero-actions"><a class="noir-button" href="#caso-completo">ABRIR EL EXPEDIENTE</a><a class="noir-text-button" href="#pieza-central">EXPLORAR EL CORTO <i class="fa-solid fa-play" aria-hidden="true"></i></a></div>
  <div class="hero-file">CASO ABIERTO<br><strong>ID—99X</strong><span></span></div>
  <span class="hero-bottom-caption">UNA EXPERIENCIA TRANSMEDIA DE TERROR PSICOLÓGICO</span>
@@ -424,7 +429,7 @@
         <section id="microcontenidos" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-zinc-900 evidence-grid">
             <div class="max-w-3xl mb-10">
                 <span class="text-xs font-bold uppercase tracking-widest text-bloodRed block mb-1">
-                    Expansión Narrativa Transmedia // Piezas E3
+                    EXPANSIONES NARRATIVA Y TRANSMEDIA // PIEZAS
                 </span>
                 <h2 class="font-display text-3xl sm:text-5xl text-white uppercase tracking-wide">
                     ARCHIVOS CLASIFICADOS Y MICROCONTENIDOS
@@ -943,5 +948,6 @@
          LÓGICA INTERACTIVA (JAVASCRIPT)
          ========================================================= -->
     <script src="app.js"></script>
+    <script src="motion.js" defer></script>
 </body>
 </html>
