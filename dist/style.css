@@ -193,11 +193,11 @@
 html { scroll-padding-top: 125px; }
 .implementation-note { font-size: 13px; line-height: 1.6; color: #a1a1aa; margin: 14px 0; }
 :focus-visible { outline: 2px solid #ef4444; outline-offset: 4px; }
-#videoStage { min-height: 420px; }
+#videoStage { width: 100%; min-height: 420px; }
 #videoActivePlayer { overflow-y: auto; }
 #videoStage #sequenceDisplay { padding-top: 20px; padding-bottom: 20px; }
 @media (max-width: 639px) {
- #videoStage { min-height: 570px; }
+ #videoStage { min-height: 570px; aspect-ratio: auto; }
  #videoThumbnailOverlay > div { gap: 12px; }
  #videoActivePlayer { padding: 18px; }
  #videoActivePlayer > div:last-child > div:last-child { flex-wrap: wrap; gap: 12px; }

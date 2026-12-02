@@ -309,3 +309,9 @@ document.querySelectorAll('.redacted').forEach(el => {
     el.setAttribute('aria-label','Desclasificar texto oculto');
     el.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); el.click(); } });
 });
+
+// Open the complete dossier from every editorial entry point.
+document.querySelectorAll('a[href="#caso-completo"]').forEach(link => link.addEventListener('click', () => {
+    document.getElementById('caso-completo').open = true;
+}));
+if (location.hash === '#caso-completo') document.getElementById('caso-completo').open = true;
