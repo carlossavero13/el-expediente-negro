@@ -26,3 +26,13 @@ html{scroll-padding-top:24px}body{background:var(--noir-paper);background-image:
   .journey-strip>div:nth-child(2n){border-right:0}
   .journey-strip>div:nth-child(2n+1){padding-left:0!important}
 }
+
+/* MENU MOVIL: tipografia editorial */
+.editorial-header #mobileMenu{padding:10px 22px 14px;background:linear-gradient(180deg,#e9e7e3 0%,#dfdcd6 100%);border-bottom:1px solid #b6b2aa;box-shadow:0 20px 34px rgba(10,10,10,.22);counter-reset:menu;max-height:calc(100vh - 90px);overflow-y:auto}
+.editorial-header #mobileMenu::before{content:"ÍNDICE // SECCIONES";display:block;padding:7px 0 9px;font-family:Inter,Arial,sans-serif;font-size:8px;font-weight:700;letter-spacing:2.6px;color:#8a857c;border-bottom:1px solid rgba(11,11,11,.28)}
+.editorial-header #mobileMenu a.mobile-link{counter-increment:menu;display:flex;align-items:center;gap:13px;padding:12px 2px;border-bottom:1px solid rgba(11,11,11,.14);font-family:'Oswald',Impact,sans-serif;font-size:16px;font-weight:500;letter-spacing:1.1px;text-transform:uppercase;color:#0b0b0b;transition:color .16s,padding-left .16s}
+.editorial-header #mobileMenu a.mobile-link::before{content:"0" counter(menu);min-width:17px;font-family:Inter,Arial,sans-serif;font-size:8px;font-weight:700;letter-spacing:1px;color:#8a857c}
+.editorial-header #mobileMenu a.mobile-link::after{content:"\2192";margin-left:auto;font-size:12px;color:#8a857c;transition:transform .16s,color .16s}
+.editorial-header #mobileMenu a.mobile-link:last-child{border-bottom:0}
+.editorial-header #mobileMenu a.mobile-link:hover,.editorial-header #mobileMenu a.mobile-link:focus-visible{color:#a8231f;padding-left:7px}
+.editorial-header #mobileMenu a.mobile-link:hover::after{color:#a8231f;transform:translateX(3px)}
