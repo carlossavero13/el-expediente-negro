@@ -221,6 +221,17 @@ html.motion .mx-scan::after {
   animation: mx-scanband 11s linear infinite;
 }
 
+/* Sangre que escurre al hacer scroll */
+html.motion .mx-blood {
+  position: fixed;
+  inset: 0;
+  z-index: 28;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
 /* ------------------------------------------------------------
    4. BARRA DE PROGRESO, VOLVER ARRIBA Y LINTERNA
    ------------------------------------------------------------ */
@@ -685,8 +696,18 @@ html.motion #caso-completo[open] > summary b {
   .mx-intro { display: none !important; }
   .mx-scan,
   .mx-grain,
-  .mx-light { display: none !important; }
+  .mx-light,
+  .mx-blood { display: none !important; }
   .mx-top { transition: none; }
+}
+
+@media print {
+  .mx-blood,
+  .mx-grain,
+  .mx-scan,
+  .mx-light,
+  .mx-progress,
+  .mx-top { display: none !important; }
 }
 
 /* En pantallas tÃ¡ctiles no hay linterna ni hover 3D. */

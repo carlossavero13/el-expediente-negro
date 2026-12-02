@@ -251,7 +251,148 @@
     }
 
     /* --------------------------------------------------------
-       6. CAPAS DE TEXTURA
+       6. SANGRE QUE ESCURRE AL HACER SCROLL
+       -------------------------------------------------------- */
+    function initBlood() {
+      var canvas = el('canvas', 'mx-blood');
+      canvas.setAttribute('aria-hidden', 'true');
+      doc.body.appendChild(canvas);
+
+      var ctx = canvas.getContext('2d');
+      if (!ctx) return;
+
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var width = 0;
+      var height = 0;
+      var drops = [];
+      var maxDrops = window.innerWidth < 700 ? 14 : 24;
+      var lastScroll = window.pageYOffset || 0;
+      var lastSpawn = 0;
+      var raf = 0;
+      var lastFrame = 0;
+
+      function sizeCanvas() {
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = Math.round(width * dpr);
+        canvas.height = Math.round(height * dpr);
+        canvas.style.width = width + 'px';
+        canvas.style.height = height + 'px';
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      sizeCanvas();
+      window.addEventListener('resize', sizeCanvas, { passive: true });
+
+      function spawn(strength) {
+        if (drops.length >= maxDrops) return;
+
+        var zone = Math.random();
+        var margin = Math.min(130, width * 0.18);
+        var x;
+
+        if (zone < 0.26) x = Math.random() * margin;
+        else if (zone < 0.52) x = width - Math.random() * margin;
+        else x = Math.random() * width;
+
+        var r = 1.3 + Math.random() * 2.3 + (strength > 55 ? 0.7 : 0);
+        var startY = -6 - Math.random() * 34;
+
+        drops.push({
+          x: x,
+          y: startY,
+          vy: 0.7 + Math.random() * 1.2,
+          vx: (Math.random() - 0.5) * 0.24,
+          g: 0.05 + Math.random() * 0.045,
+          r: r,
+          phase: Math.random() * 6.28,
+          trail: [{ x: x, y: startY }]
+        });
+      }
+
+      function paint(drop) {
+        var trail = drop.trail;
+        var i;
+
+        for (i = 1; i < trail.length; i++) {
+          var t = i / trail.length;
+          ctx.beginPath();
+          ctx.lineCap = 'round';
+          ctx.lineWidth = drop.r * 2 * (0.3 + t * 0.8);
+          ctx.strokeStyle = 'rgba(' + (112 + Math.round(t * 24)) + ', 8, 12, ' + (0.12 + t * 0.55) + ')';
+          ctx.moveTo(trail[i - 1].x, trail[i - 1].y);
+          ctx.lineTo(trail[i].x, trail[i].y);
+          ctx.stroke();
+        }
+
+        var head = trail[trail.length - 1];
+        ctx.beginPath();
+        ctx.fillStyle = 'rgba(148, 12, 17, .82)';
+        ctx.arc(head.x, head.y, drop.r * 1.05, 0, Math.PI * 2);
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.fillStyle = 'rgba(226, 92, 84, .5)';
+        ctx.arc(head.x - drop.r * 0.3, head.y - drop.r * 0.3, drop.r * 0.34, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      function frame(now) {
+        var dt = lastFrame ? Math.min(2.4, (now - lastFrame) / 16.667) : 1;
+        lastFrame = now;
+        ctx.clearRect(0, 0, width, height);
+
+        for (var i = drops.length - 1; i >= 0; i--) {
+          var drop = drops[i];
+          drop.vy += drop.g * dt;
+          drop.x += (drop.vx + Math.sin(drop.y * 0.018 + drop.phase) * 0.22) * dt;
+          drop.y += drop.vy * dt;
+
+          drop.trail.push({ x: drop.x, y: drop.y });
+          if (drop.trail.length > 18) drop.trail.shift();
+
+          paint(drop);
+
+          if (drop.y > height + 30) drops.splice(i, 1);
+        }
+
+        if (drops.length) {
+          raf = window.requestAnimationFrame(frame);
+        } else {
+          raf = 0;
+          lastFrame = 0;
+        }
+      }
+
+      function start() {
+        if (!raf) {
+          lastFrame = 0;
+          raf = window.requestAnimationFrame(frame);
+        }
+      }
+
+      window.addEventListener('scroll', function () {
+        var y = window.pageYOffset || doc.documentElement.scrollTop || 0;
+        var delta = y - lastScroll;
+        lastScroll = y;
+        if (!delta) return;
+
+        var speed = Math.abs(delta);
+        var now = window.performance ? performance.now() : Date.now();
+        var wait = speed > 32 ? 75 : 115;
+        if (now - lastSpawn < wait) return;
+        lastSpawn = now;
+
+        var count = speed > 70 ? 3 : speed > 24 ? 2 : 1;
+        for (var i = 0; i < count; i++) spawn(speed);
+        start();
+      }, { passive: true });
+    }
+
+    initBlood();
+
+    /* --------------------------------------------------------
+       7. CAPAS DE TEXTURA
        -------------------------------------------------------- */
     var grain = el('div', 'mx-grain');
     grain.setAttribute('aria-hidden', 'true');
